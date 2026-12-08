@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio Fader II</title>
+<meta name="description" content="Radio Fader II — песни Луиса Фадера на русском и подкасты круглые сутки, по фиксированной программе.">
+<link rel="stylesheet" href="player/style.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body class="radio-studio" data-station="stations/ru/">
+<main class="wrap">
+  <header>
+    <div class="logo"><span class="dot"></span><h1 id="name">Radio Fader II</h1></div>
+    <p id="tagline"></p>
+  </header>
+
+  <div class="studio-layout">
+    <img class="studio-art" src="studio.webp" width="1536" height="1024"
+         alt="Луис, Наталья, Алессио, Камиль, Франко, Хульета, Люси, София и Василий в радиостудии. За окном — бирюзовая крепость «Наша утопия»."
+         fetchpriority="high">
+    <section class="onair">
+      <div class="live"><span class="pulse"></span> <span>В эфире</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <h2 id="program"></h2>
+      <p id="programDesc" class="muted"></p>
+      <div class="now">
+        <div id="kind" class="kind"></div>
+        <div id="title" class="title"></div>
+        <div id="from" class="muted"></div>
+        <p id="desc" class="desc"></p>
+        <div class="progress"><div id="bar"></div></div>
+        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+      </div>
+      <div class="controls">
+        <button id="play" class="play">▶ Слушать</button>
+        <input id="vol" type="range" min="0" max="1" step="0.01">
+      </div>
+    </section>
+  </div>
+
+  <div class="schedule-layout">
+    <section>
+      <h3 id="nextH">Далее</h3>
+      <ol id="next" class="next"></ol>
+    </section>
+
+    <section>
+      <h3 id="todayH">Программа на сегодня</h3>
+      <table id="today" class="grid"></table>
+    </section>
+  </div>
+</main>
+<script src="player/player.js?v=20261208c"></script>
+<script type="module" src="illustrations.js?v=15min"></script>
+</body>
+</html>

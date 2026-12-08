@@ -1,0 +1,70 @@
+:root{--bg:#0f1222;--card:#171b31;--ink:#f3f1ea;--muted:#a9a8b8;--accent:#e0577f;--accent2:#45c7c0;--line:#2a2f4d}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#2a1f45 0,transparent 60%),var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:24px 18px 60px}
+header{margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo h1{margin:0;font-size:28px;letter-spacing:.5px}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,87,127,.25)}
+header p{margin:6px 0 0;color:var(--muted)}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{margin:6px 0 2px;font-size:22px}
+h3{margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.muted{color:var(--muted)}
+.live{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.pulse{width:8px;height:8px;border-radius:50%;background:#666}
+body.on .pulse{background:#ff4d4d;animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.3}}
+.now{margin:14px 0;padding:14px;border-radius:12px;background:rgba(255,255,255,.03)}
+.kind{font-size:13px;color:var(--accent2)}
+.title{font-size:24px;font-weight:700;margin:2px 0}
+.desc{font-size:14px;color:var(--muted);margin:8px 0 0}
+.desc:empty{display:none}
+.progress{height:4px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.row{display:flex;justify-content:space-between;font-size:13px;margin-top:6px}
+.controls{display:flex;align-items:center;gap:14px}
+.play{flex:1;border:0;border-radius:999px;padding:14px 20px;font-size:18px;font-weight:700;color:#fff;background:var(--accent);cursor:pointer}
+.play:hover{filter:brightness(1.1)}
+input[type=range]{width:120px;accent-color:var(--accent)}
+.next{list-style:none;margin:0;padding:0}
+.next li{padding:6px 0;border-bottom:1px solid var(--line)}
+.next li:last-child{border:0}
+.next time{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:8px}
+.next small{color:var(--muted)}
+.next li.pod{color:var(--accent2)}
+.grid{width:100%;border-collapse:collapse}
+.grid caption{text-align:left;color:var(--muted);padding-bottom:6px}
+.grid td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.grid td:first-child{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid tr.cur td{background:rgba(224,87,127,.12)}
+.grid small{color:var(--muted)}
+a{color:var(--accent2)}
+.listeners{font-size:13px;color:var(--muted);margin-top:4px}
+.listeners b{color:var(--ink)}
+.listeners .ear{color:var(--accent2);font-size:10px;margin-right:2px}
+body.on .listeners .ear{animation:p 1.4s infinite}
+/* programas que se abren: lo que va a sonar, en orden */
+.grid caption .hint{display:block;font-size:12px;opacity:.8}
+.grid tr.prog{cursor:pointer}
+.grid tr.prog:hover td,.grid tr.prog:focus-visible td{background:rgba(255,255,255,.04)}
+.grid tr.prog:focus-visible{outline:2px solid var(--accent2);outline-offset:-2px}
+.grid .chev{display:inline-block;color:var(--muted);font-size:12px;transition:transform .2s}
+.grid tr.open .chev{transform:rotate(180deg)}
+.grid tr.prog-items td{padding:0 0 8px;border-top:0}
+.grid tr.prog-items td:first-child{white-space:normal}
+.prog-list{list-style:none;margin:0;padding:4px 8px;max-height:340px;overflow:auto;border-radius:10px;background:rgba(0,0,0,.18);color:var(--ink)}
+.prog-list li{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+.prog-list li:last-child{border:0}
+.prog-list time{color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.prog-list .ic{flex:none;width:1.2em;text-align:center;color:var(--accent2)}
+.prog-list small{color:var(--muted)}
+.prog-list li.past{opacity:.45}
+.prog-list li.cur{color:var(--accent);font-weight:600}
+.prog-list li.cur time::after{content:" ▶"}
+.prog-list li.pod{color:var(--accent2)}
+.prog-list li.surprise span,.next li.surprise{color:#f2c94c;font-weight:600}
+.prog-list.sections li{font-size:15px}
+.prog-list.sections time{min-width:7.5em}
+/* выделенные пункты программы (highlight в station.json): золотой жирный */
+.next li.hl,.prog-list li.hl,.next li.hl small,.prog-list li.hl small,.prog-list li.hl .ic{color:#e6b422;font-weight:700}

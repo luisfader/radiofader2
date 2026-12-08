@@ -1,0 +1,493 @@
+{
+ "id": "fader2",
+ "lang": "ru",
+ "timezone": "Europe/Moscow",
+ "seed": 2026,
+ "name": "Radio Fader II",
+ "tagline": "Песни Луиса Фадера на русском и истории — круглые сутки",
+ "strings": {
+  "listen": "Слушать",
+  "pause": "Пауза",
+  "live": "В эфире",
+  "now": "Сейчас звучит",
+  "next": "Далее",
+  "today": "Программа на сегодня",
+  "podcast": "Подкаст",
+  "song": "Песня",
+  "instrumental": "Инструментал",
+  "loading": "Настраиваемся на волну…",
+  "error": "Не удалось загрузить трек, переключаемся…",
+  "volume": "Громкость",
+  "timeNote": "Время московское",
+  "weekdays": [
+   "Воскресенье",
+   "Понедельник",
+   "Вторник",
+   "Среда",
+   "Четверг",
+   "Пятница",
+   "Суббота"
+  ],
+  "from": "из",
+  "rerun": "повтор",
+  "spot": "Позывной"
+ },
+ "music": {
+  "worldLangs": [
+   "ru"
+  ],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "_note": "Radio Fader II: только песни на русском (catalog/music.json). Инструменталы Луис добавит позже: доли instrumental в dayparts уже стоят — как только в каталоге появятся инструменталы, они начнут звучать сами.",
+  "homeLangs": [
+   "ru"
+  ],
+  "intlAllDay": false,
+  "fixed": [
+   {
+    "_note": "Луис, 2026-12-06: «Космический снегопад» каждый день ровно в 01:00 МСК (и только тогда).",
+    "id": "ru-new-kosmicheskij-snegopad",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "01:00"
+   },
+   {
+    "_note": "Луис, 2026-12-07: «Город на паузе» каждый день ровно в 22:00 МСК, перед передачей в 22:00.",
+    "id": "ru-new-gorod-na-pauze",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "22:00"
+   }
+  ]
+ },
+ "podcasts": {
+  "langs": [
+   "ru"
+  ],
+  "bigEpisodeMin": 600,
+  "exclude": [
+   "ot-portovyh-bordelej-ru"
+  ],
+  "repeatShort": true,
+  "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
+  "fixed": [
+   {
+    "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес.",
+    "id": "borhes-internet-ru",
+    "days": [
+     1
+    ],
+    "at": "11:00"
+   },
+   {
+    "_note": "Интервью Франко: вт 8.12 и ср 9.12 в 18:00 МСК, и больше нет (Луис). Убрать в четверг.",
+    "id": "intervyu-franko-ru",
+    "days": [
+     2,
+     3
+    ],
+    "at": "18:00"
+   },
+   {
+    "_note": "«Музыкальный вторник» (Луис, 2026-12-08): каждый вторник в 10:00 МСК. Выпуск 1 — «От костра до наушников»; премьера 8.12.",
+    "id": "muzykalnyj-vtornik-1-ru",
+    "days": [
+     2
+    ],
+    "at": "10:00"
+   }
+  ]
+ },
+ "rules": {
+  "songSeparationMin": 90,
+  "maxPerDay": 3,
+  "varietyPower": 2,
+  "_noteVariety": "Луис, 2026-12-08: одна песня — не больше 3 раз в день; ротация разнообразнее (редкие песни в приоритете).",
+  "maxSameWorldInRow": 2,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ],
+  "gapSec": 3
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "01:00",
+   "name": "Ностальгия",
+   "desc": "Полуночная передача о том, что было и не забывается: светлая грусть и воспоминания.",
+   "moods": "LAM",
+   "instrumental": 0.35,
+   "podcasts": 0
+  },
+  {
+   "from": "01:00",
+   "to": "05:00",
+   "name": "Ночная волна",
+   "desc": "Ночь: спокойные песни под звёздами.",
+   "moods": "MLA",
+   "instrumental": 0.8,
+   "pattern": "IIIIS",
+   "podcasts": 0,
+   "_noteDesc": "Когда появятся инструменталы, вернуть: «Ночь: четыре инструментала — и одна песня, по кругу.»"
+  },
+  {
+   "from": "05:00",
+   "to": "07:00",
+   "name": "Рассвет",
+   "desc": "Мягкое пробуждение: светлая музыка.",
+   "moods": "EA",
+   "instrumental": 0.3,
+   "podcasts": 0
+  },
+  {
+   "from": "07:00",
+   "to": "10:00",
+   "name": "Доброе утро, Синея",
+   "desc": "Утро: самые радостные и светлые песни и короткие подкасты.",
+   "moods": "EA",
+   "instrumental": 0.1,
+   "podcasts": 7
+  },
+  {
+   "from": "10:00",
+   "to": "13:00",
+   "name": "Страницы в эфире",
+   "desc": "Радостные песни и романы Роберта Фадера, рассказанные вслух.",
+   "moods": "EAF",
+   "instrumental": 0.1,
+   "podcasts": 7,
+   "big": 2
+  },
+  {
+   "from": "13:00",
+   "to": "14:00",
+   "name": "Обеденный перерыв",
+   "desc": "Бодрые песни к обеду.",
+   "moods": "EF",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "14:00",
+   "to": "18:00",
+   "name": "Дневной драйв",
+   "desc": "День: самые энергичные песни, движение и драйв — и подкасты.",
+   "moods": "FEM",
+   "instrumental": 0.1,
+   "podcasts": 9,
+   "big": 3
+  },
+  {
+   "from": "18:00",
+   "to": "22:00",
+   "name": "Вечер любви",
+   "desc": "Вечер и ужин: самые романтичные песни о любви и большие выпуски.",
+   "moods": "A",
+   "instrumental": 0.1,
+   "podcasts": 4,
+   "big": 3
+  },
+  {
+   "from": "22:00",
+   "to": "24:00",
+   "name": "Тихий час",
+   "desc": "Нежные и романтичные песни перед сном.",
+   "moods": "ALM",
+   "instrumental": 0.3,
+   "podcasts": 0
+  }
+ ],
+ "spots": {
+  "_note": "Позывной каждые 20 минут: ставится между треками сразу после :00, :20 и :40. Ночью — спокойные, днём — все семь по кругу.",
+  "everyMin": 20,
+  "calmFrom": 0.3,
+  "items": [
+   {
+    "id": "spot-ru-1-verdegrad",
+    "music": "Вердеград",
+    "mood": "calm",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-1-verdegrad.mp3"
+   },
+   {
+    "id": "spot-ru-2-volny-lyubvi",
+    "music": "Волны любви",
+    "mood": "calm",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-2-volny-lyubvi.mp3"
+   },
+   {
+    "id": "spot-ru-3-gimn-verdegrada",
+    "music": "Гимн Вердеграда",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-3-gimn-verdegrada.mp3"
+   },
+   {
+    "id": "spot-ru-4-motivacion-38",
+    "music": "Motivación 38",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-4-motivacion-38.mp3"
+   },
+   {
+    "id": "spot-ru-5-strasti-boevaya",
+    "music": "Страсти (Versión de combate)",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-5-strasti-boevaya.mp3"
+   },
+   {
+    "id": "spot-ru-6-buri-serdca",
+    "music": "Бури сердца",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-6-buri-serdca.mp3"
+   },
+   {
+    "id": "spot-ru-7-almas-rebeldes",
+    "music": "Almas rebeldes",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "audio/spots/spot-ru-7-almas-rebeldes.mp3"
+   }
+  ]
+ },
+ "hourSpots": {
+  "_note": "Спот «Постановление номер один» (Октавио и Наталья, одобрен Луисом 2026-12-08): в начале каждого часа, первым после hh:00. Позывной этого часа звучит после следующей песни или выпуска.",
+  "items": [
+   {
+    "id": "spot-ru-comunicado-1",
+    "music": "Постановление номер один",
+    "mood": "comedy",
+    "duration": 31.76,
+    "src": "audio/spots/spot-ru-comunicado-1.mp3"
+   }
+  ]
+ },
+ "_logic": "Логика дня (для всех станций): утро — радостные (E), день — энергичные (F), вечер и ужин — очень романтичные (A, повторы допустимы), 01–05 — ночь: 4 инструментала + 1 песня.",
+ "extraSpots": [
+  {
+   "_note": "Новогодние спо́ты (одобрены Луисом 2026-12-06): по одному каждые 3 часа по кругу, в hh:10 после 00, 03, 06… — посередине между позывными каждые 20 минут.",
+   "everyMin": 180,
+   "offsetMin": 10,
+   "items": [
+    {
+     "id": "spot-ru-ng-1-zimnij-den",
+     "music": "Зимний день",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "audio/spots/spot-ru-ng-1-zimnij-den.mp3"
+    },
+    {
+     "id": "spot-ru-ng-2-snezhnoe-serdce",
+     "music": "Снежное сердце",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "audio/spots/spot-ru-ng-2-snezhnoe-serdce.mp3"
+    },
+    {
+     "id": "spot-ru-ng-3-corazon-de-invierno",
+     "music": "Corazón de invierno",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "audio/spots/spot-ru-ng-3-corazon-de-invierno.mp3"
+    },
+    {
+     "id": "spot-ru-ng-4-nevada-justiciera",
+     "music": "Nevada justiciera",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "audio/spots/spot-ru-ng-4-nevada-justiciera.mp3"
+    }
+   ]
+  }
+ ],
+ "specials": [
+  {
+   "_note": "Воскресенье 23:00–24:00 (Луис, 2026-12-06). В начале — выпуски с program=romanticheskij-vecher (extra.json), дальше романтические песни.",
+   "days": [
+    0
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Романтический вечер",
+   "desc": "Воскресный поздний вечер: истории о любви и самые нежные песни Луиса Фадера.",
+   "moods": "AL",
+   "instrumental": 0.3,
+   "podcasts": 0,
+   "program": "romanticheskij-vecher"
+  },
+  {
+   "_note": "Понедельник 11:00–12:00: «Литературный понедельник» — выпуск в 11:00 (podcasts.fixed), потом песни.",
+   "days": [
+    1
+   ],
+   "from": "11:00",
+   "to": "12:00",
+   "name": "Литературный понедельник",
+   "desc": "Каждый понедельник в 11:00 — разговор о книгах и писателях, а потом песни Луиса Фадера.",
+   "moods": "AEM",
+   "instrumental": 0.1,
+   "podcasts": 0
+  }
+ ],
+ "adBlocks": [
+  {
+   "_note": "Реклама романа «Венецианская маска» (одобрено Луисом 2026-12-06): каждый ролик раз в день, между роликами — две песни из саундтрека романа. Блок каждый день в 19:30 МСК, порядок роликов сдвигается по дням. На Radio Fader II между роликами — песни «Волн любви» на русском (саундтрек «Маски» на итальянском).",
+   "label": "Реклама",
+   "at": "19:30",
+   "songsBetween": 2,
+   "songsAfterLast": true,
+   "songWorlds": [
+    "volny"
+   ],
+   "ads": [
+    {
+     "id": "spot-ru-maska-1-amore-lunare",
+     "music": "Amore lunare",
+     "duration": 44.8,
+     "src": "audio/spots/spot-ru-maska-1-amore-lunare.mp3"
+    },
+    {
+     "id": "spot-ru-maska-2-maschera-di-venezia-ii",
+     "music": "Maschera di Venezia (II)",
+     "duration": 44.54,
+     "src": "audio/spots/spot-ru-maska-2-maschera-di-venezia-ii.mp3"
+    },
+    {
+     "id": "spot-ru-maska-3-notte-di-mistero",
+     "music": "Notte di mistero",
+     "duration": 44.54,
+     "src": "audio/spots/spot-ru-maska-3-notte-di-mistero.mp3"
+    },
+    {
+     "id": "spot-ru-maska-4-il-canto-delle-sirene",
+     "music": "Il canto delle sirene",
+     "duration": 44.54,
+     "src": "audio/spots/spot-ru-maska-4-il-canto-delle-sirene.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (утро), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "08:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-1-volny-lyubvi",
+     "music": "Волны любви",
+     "duration": 38.03,
+     "src": "audio/spots/spot-ru-volny-1-volny-lyubvi.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (день), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "15:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-3-dozhd",
+     "music": "Дождь",
+     "duration": 38.03,
+     "src": "audio/spots/spot-ru-volny-3-dozhd.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (перед сном), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "22:50",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-2-glubina-lyubvi",
+     "music": "Глубина любви",
+     "duration": 38.03,
+     "src": "audio/spots/spot-ru-volny-2-glubina-lyubvi.mp3"
+    }
+   ]
+  }
+ ],
+ "featured": [],
+ "sections": {
+  "Ностальгия": {
+   "00:00": "Старые письма",
+   "00:30": "Фотографии в шкатулке"
+  },
+  "Ночная волна": {
+   "01:00": "Лунная дорожка",
+   "02:00": "Город спит",
+   "03:00": "Час звездочёта",
+   "04:00": "Перед рассветом"
+  },
+  "Рассвет": {
+   "05:00": "Первые лучи",
+   "06:00": "Кофе на подоконнике"
+  },
+  "Доброе утро, Синея": {
+   "07:00": "Подъём с улыбкой",
+   "08:00": "Утренний трамвай",
+   "09:00": "Солнце над Синеей"
+  },
+  "Страницы в эфире": {
+   "10:00": "Открываем книгу",
+   "11:00": "Глава с продолжением",
+   "12:00": "Закладка на полдень"
+  },
+  "Обеденный перерыв": {
+   "13:00": "Суп и песня",
+   "13:30": "Десерт для души"
+  },
+  "Дневной драйв": {
+   "14:00": "Полный вперёд",
+   "15:00": "Ритм большого города",
+   "16:00": "Танцы на рабочем месте",
+   "17:00": "Час пик"
+  },
+  "Вечер любви": {
+   "18:00": "Ужин при свечах",
+   "19:00": "Признания",
+   "20:00": "Медленный танец",
+   "21:00": "Последний танец"
+  },
+  "Тихий час": {
+   "22:00": "Тёплый плед",
+   "23:00": "Колыбельная для взрослых"
+  },
+  "Романтический вечер": {
+   "23:00": "Истории о любви",
+   "23:30": "Самое нежное"
+  },
+  "Литературный понедельник": {
+   "11:00": "Книжная полка",
+   "11:30": "Послесловие"
+  }
+ }
+}

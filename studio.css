@@ -1,0 +1,98 @@
+.radio-studio {
+  --bg: #0c1719;
+  --card: #142427;
+  --ink: #fbf3e4;
+  --muted: #c3cdc6;
+  --accent: #ebbd79;
+  --accent2: #a4ddd2;
+  --line: #39504e;
+  background: radial-gradient(ellipse at 38% 0, #233e3d 0, transparent 70%) no-repeat var(--bg);
+}
+
+.radio-studio .wrap {
+  max-width: 1280px;
+  padding: clamp(24px, 4vw, 52px) clamp(16px, 4vw, 48px) 56px;
+}
+
+.radio-studio header {
+  margin-bottom: clamp(20px, 3vw, 32px);
+}
+
+.radio-studio .logo {
+  gap: 16px;
+}
+
+.radio-studio .logo h1 {
+  font: 500 clamp(42px, 6vw, 76px)/1 Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.radio-studio .dot {
+  flex: 0 0 9px;
+  height: 9px;
+  box-shadow: 0 0 0 4px #ebbd7930;
+}
+
+.studio-layout,
+.schedule-layout {
+  display: grid;
+  gap: 18px;
+}
+
+.studio-layout {
+  align-items: center;
+}
+
+.schedule-layout {
+  margin-top: 18px;
+}
+
+.studio-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+}
+
+.radio-studio section {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(16px, 2.4vw, 24px);
+  overflow-wrap: anywhere;
+}
+
+.radio-studio .play {
+  color: #281c10;
+}
+
+.radio-studio .controls input {
+  width: min(105px, 30%);
+  margin: 0;
+}
+
+.radio-studio :is(button, input, a):focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 4px;
+}
+
+.radio-studio .grid tr.cur td {
+  background: #ebbd791c;
+}
+
+@media (min-width: 800px) {
+  .studio-layout {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  }
+
+  .schedule-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radio-studio.on .pulse {
+    animation: none;
+  }
+}

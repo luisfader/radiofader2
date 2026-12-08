@@ -1,0 +1,1301 @@
+{
+ "note": "Radio Fader II: только песни на русском. Аудио лежит в audio/ этого репозитория.",
+ "tracks": [
+  {
+   "id": "horizonte-1-01-dusha-v-bunkere",
+   "title": "Душа в бункере",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 189,
+   "src": "audio/music/01-dusha-v-bunkere.mp3"
+  },
+  {
+   "id": "horizonte-1-06-proshchaj-plohaya-zima",
+   "title": "Прощай, плохая зима",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 146,
+   "src": "audio/music/06-proshchaj-plohaya-zima.mp3"
+  },
+  {
+   "id": "horizonte-1-02-dozhd-lyubvi",
+   "title": "Дождь любви",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 158,
+   "src": "audio/music/02-dozhd-lyubvi.mp3"
+  },
+  {
+   "id": "horizonte-1-13-gryaznye-gryozy",
+   "title": "Грязные грёзы",
+   "artist": "Марта",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 224,
+   "src": "audio/music/13-gryaznye-gryozy.mp3"
+  },
+  {
+   "id": "horizonte-1-18-gde-konchaetsya-pustynya",
+   "title": "Где кончается пустыня",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 212,
+   "src": "audio/music/18-gde-konchaetsya-pustynya.mp3"
+  },
+  {
+   "id": "horizonte-1-15-zavtra-budet-luchshe",
+   "title": "Завтра будет лучше",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 228,
+   "src": "audio/music/15-zavtra-budet-luchshe.mp3"
+  },
+  {
+   "id": "horizonte-1-11-poka-chto-pro-sebya",
+   "title": "Пока что про себя",
+   "artist": "Оксана (молча)",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 185,
+   "src": "audio/music/11-poka-chto-pro-sebya.mp3"
+  },
+  {
+   "id": "horizonte-1-16-polozhim-klyuchi",
+   "title": "Положим ключи",
+   "artist": "Тёма и охладители",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 238,
+   "src": "audio/music/16-polozhim-klyuchi.mp3"
+  },
+  {
+   "id": "horizonte-1-19-ona-ne-dyshit",
+   "title": "Она не дышит",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 227,
+   "src": "audio/music/19-ona-ne-dyshit.mp3"
+  },
+  {
+   "id": "horizonte-1-17-o-chyom-my-mechtaem",
+   "title": "О чём мы мечтаем",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 228,
+   "src": "audio/music/17-o-chyom-my-mechtaem.mp3"
+  },
+  {
+   "id": "horizonte-1-03-zavtra-budet-dozhd",
+   "title": "Завтра будет дождь",
+   "artist": "Алексей и Наталья",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 252,
+   "src": "audio/music/03-zavtra-budet-dozhd.mp3"
+  },
+  {
+   "id": "horizonte-1-14-zavtra-budet-dozhd-oksana",
+   "title": "Завтра будет дождь (Оксана и Наталья)",
+   "artist": "Оксана и Наталья",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 213,
+   "src": "audio/music/14-zavtra-budet-dozhd-oksana.mp3"
+  },
+  {
+   "id": "horizonte-1-05-mir-tvoj",
+   "title": "Мир твой",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 179,
+   "src": "audio/music/05-mir-tvoj.mp3"
+  },
+  {
+   "id": "horizonte-1-09-shyolkovyj-rassvet",
+   "title": "Шёлковый рассвет",
+   "artist": "Оксана и Наталья",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 198,
+   "src": "audio/music/09-shyolkovyj-rassvet.mp3"
+  },
+  {
+   "id": "horizonte-1-04-za-kraem-tmy",
+   "title": "За краем тьмы",
+   "artist": "Оксана и Проект R",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 193,
+   "src": "audio/music/04-za-kraem-tmy.mp3"
+  },
+  {
+   "id": "horizonte-1-07-akvarelnye-oblaka",
+   "title": "Акварельные облака",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 177,
+   "src": "audio/music/07-akvarelnye-oblaka.mp3"
+  },
+  {
+   "id": "horizonte-1-10-siyayushchij-gorizont",
+   "title": "Сияющий горизонт",
+   "artist": "Оксана",
+   "world": "horizonte",
+   "worldTitle": "Сияющий горизонт",
+   "disc": "Сияющий горизонт",
+   "discNames": {
+    "es": "Сияющий горизонт",
+    "ru": "Сияющий горизонт",
+    "en": "Сияющий горизонт",
+    "it": "Сияющий горизонт"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 198,
+   "src": "audio/music/10-siyayushchij-gorizont.mp3"
+  },
+  {
+   "id": "volny-1-06-sudba",
+   "title": "Судьба",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Волны любви",
+   "discNames": {
+    "es": "Волны любви",
+    "ru": "Волны любви",
+    "en": "Волны любви",
+    "it": "Волны любви"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 183,
+   "src": "audio/music/06-sudba.mp3"
+  },
+  {
+   "id": "volny-2-19-volny-lyubvi-pesnya",
+   "title": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 215,
+   "src": "audio/music/19-volny-lyubvi-pesnya.mp3"
+  },
+  {
+   "id": "volny-2-08-tancuj-so-mnoj",
+   "title": "Танцуй со мной под луной",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 259,
+   "src": "audio/music/08-tancuj-so-mnoj.mp3"
+  },
+  {
+   "id": "volny-2-10-slyshish-menya",
+   "title": "Слышишь меня?",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 282,
+   "src": "audio/music/10-slyshish-menya.mp3"
+  },
+  {
+   "id": "volny-2-11-pomnish",
+   "title": "Помнишь?",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 210,
+   "src": "audio/music/11-pomnish.mp3"
+  },
+  {
+   "id": "volny-2-18-tetrad",
+   "title": "Тетрадь",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 243,
+   "src": "audio/music/18-tetrad.mp3"
+  },
+  {
+   "id": "volny-2-12-moya-vselennaya",
+   "title": "Моя Вселенная",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 140,
+   "src": "audio/music/12-moya-vselennaya.mp3"
+  },
+  {
+   "id": "volny-2-20-eto-ne-proshchanie",
+   "title": "Это не прощание",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 258,
+   "src": "audio/music/20-eto-ne-proshchanie.mp3"
+  },
+  {
+   "id": "volny-2-14-tajnyj-dozhd",
+   "title": "Тайный дождь",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 163,
+   "src": "audio/music/14-tajnyj-dozhd.mp3"
+  },
+  {
+   "id": "volny-2-16-volny-ostalis",
+   "title": "Волны остались",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 273,
+   "src": "audio/music/16-volny-ostalis.mp3"
+  },
+  {
+   "id": "volny-3-09-odnazhdy-my-poedem-k-moryu",
+   "title": "Однажды мы поедем к морю",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 205,
+   "src": "audio/music/09-odnazhdy-my-poedem-k-moryu.mp3"
+  },
+  {
+   "id": "volny-3-03-gorod-bez-ulybok",
+   "title": "Город без улыбок",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 151,
+   "src": "audio/music/03-gorod-bez-ulybok.mp3"
+  },
+  {
+   "id": "volny-3-02-ulybnis",
+   "title": "Улыбнись",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 258,
+   "src": "audio/music/02-ulybnis.mp3"
+  },
+  {
+   "id": "volny-3-01-tri-noty",
+   "title": "Три ноты",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 227,
+   "src": "audio/music/01-tri-noty.mp3"
+  },
+  {
+   "id": "volny-3-04-rusalka-v-obeliske",
+   "title": "Русалка в обелиске",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 209,
+   "src": "audio/music/04-rusalka-v-obeliske.mp3"
+  },
+  {
+   "id": "volny-3-06-ulybayus-bez-strakha",
+   "title": "Улыбаюсь без страха",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 167,
+   "src": "audio/music/06-ulybayus-bez-strakha.mp3"
+  },
+  {
+   "id": "volny-3-08-ya-tvoya",
+   "title": "Я твоя",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 257,
+   "src": "audio/music/08-ya-tvoya.mp3"
+  },
+  {
+   "id": "volny-3-05-dobroe-utro-sineya",
+   "title": "Доброе утро, Синея",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 201,
+   "src": "audio/music/05-dobroe-utro-sineya.mp3"
+  },
+  {
+   "id": "volny-3-10-zvon-bez-kolokolov",
+   "title": "Звон без колоколов",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 208,
+   "src": "audio/music/10-zvon-bez-kolokolov.mp3"
+  },
+  {
+   "id": "volny-3-11-zolotaya-nit",
+   "title": "Золотая нить",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 229,
+   "src": "audio/music/11-zolotaya-nit.mp3"
+  },
+  {
+   "id": "volny-3-17-stolko-lyubvi",
+   "title": "Столько любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 238,
+   "src": "audio/music/17-stolko-lyubvi.mp3"
+  },
+  {
+   "id": "volny-4-01-narisovannyj-mir",
+   "title": "Нарисованный мир",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 226,
+   "src": "audio/music/01-narisovannyj-mir.mp3"
+  },
+  {
+   "id": "volny-4-02-odinochestvo-gost",
+   "title": "Одиночество — гость",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 254,
+   "src": "audio/music/02-odinochestvo-gost.mp3"
+  },
+  {
+   "id": "volny-4-03-narisovannye-mirazhi",
+   "title": "Нарисованные миражи",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 217,
+   "src": "audio/music/03-narisovannye-mirazhi.mp3"
+  },
+  {
+   "id": "volny-4-05-kamennyj-son",
+   "title": "Каменный сон",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 267,
+   "src": "audio/music/05-kamennyj-son.mp3"
+  },
+  {
+   "id": "volny-4-06-dorisuj",
+   "title": "Дорисуй",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 175,
+   "src": "audio/music/06-dorisuj.mp3"
+  },
+  {
+   "id": "volny-4-07-skazhite-ej",
+   "title": "Скажите ей",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 251,
+   "src": "audio/music/07-skazhite-ej.mp3"
+  },
+  {
+   "id": "volny-4-08-begi",
+   "title": "Беги",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 203,
+   "src": "audio/music/08-begi.mp3"
+  },
+  {
+   "id": "volny-5-01-v-chetyre-ruki",
+   "title": "В четыре руки",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 213,
+   "src": "audio/music/01-v-chetyre-ruki.mp3"
+  },
+  {
+   "id": "volny-5-02-odno-serdce",
+   "title": "Одно сердце",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 199,
+   "src": "audio/music/02-odno-serdce.mp3"
+  },
+  {
+   "id": "volny-5-03-maska-sladkogo-obmana",
+   "title": "Маска сладкого обмана",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 187,
+   "src": "audio/music/03-maska-sladkogo-obmana.mp3"
+  },
+  {
+   "id": "volny-5-04-vesna-posle-vyugi",
+   "title": "Весна после вьюги",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 192,
+   "src": "audio/music/04-vesna-posle-vyugi.mp3"
+  },
+  {
+   "id": "volny-5-05-sem-ognej",
+   "title": "Семь огней",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 191,
+   "src": "audio/music/05-sem-ognej.mp3"
+  },
+  {
+   "id": "volny-5-07-bol-i-lyubov-vo-mne",
+   "title": "Боль и любовь во мне",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 204,
+   "src": "audio/music/07-bol-i-lyubov-vo-mne.mp3"
+  },
+  {
+   "id": "volny-5-09-nashi-mgnoveniya-final",
+   "title": "Наши мгновения",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 165,
+   "src": "audio/music/09-nashi-mgnoveniya-final.mp3"
+  },
+  {
+   "id": "volny-5-10-tajna-tvoih-not",
+   "title": "Тайна твоих нот",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 224,
+   "src": "audio/music/10-tajna-tvoih-not.mp3"
+  },
+  {
+   "id": "volny-5-11-odna-stroka",
+   "title": "Одна строка",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 262,
+   "src": "audio/music/11-odna-stroka.mp3"
+  },
+  {
+   "id": "volny-6-01-pautina-razocharovaniya",
+   "title": "Паутина разочарования",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 259,
+   "src": "audio/music/01-pautina-razocharovaniya.mp3"
+  },
+  {
+   "id": "volny-6-03-ya-stanu-utrom",
+   "title": "Я стану утром",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 227,
+   "src": "audio/music/03-ya-stanu-utrom.mp3"
+  },
+  {
+   "id": "predchuvstvie-1-ty-moya-krepost",
+   "title": "Ты — моя крепость",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие",
+   "discNames": {
+    "es": "Предчувствие",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 214,
+   "src": "audio/music/ty-moya-krepost.mp3"
+  },
+  {
+   "id": "predchuvstvie-1-07b-romanticheskij-haos-oksana",
+   "title": "Романтический хаос (Оксана)",
+   "artist": "Оксана",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие",
+   "discNames": {
+    "es": "Предчувствие",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 200,
+   "src": "audio/music/07b-romanticheskij-haos-oksana.mp3"
+  },
+  {
+   "id": "ondas-1-snova-osen",
+   "title": "Снова осень",
+   "world": "ondas",
+   "worldTitle": "Ondas de amor",
+   "disc": "Ondas de amor",
+   "discNames": {
+    "es": "Ondas de amor",
+    "ru": "Ondas de amor",
+    "en": "Ondas de amor",
+    "it": "Ondas de amor"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 191,
+   "src": "audio/music/snova-osen.mp3"
+  },
+  {
+   "id": "rezonans-1-ya-po-tebe-skuchayu",
+   "title": "Я по тебе скучаю",
+   "world": "rezonans",
+   "worldTitle": "Резонанс любви",
+   "disc": "Резонанс любви",
+   "discNames": {
+    "es": "Резонанс любви",
+    "ru": "Резонанс любви",
+    "en": "Резонанс любви",
+    "it": "Резонанс любви"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 232,
+   "src": "audio/music/ya-po-tebe-skuchayu.mp3"
+  },
+  {
+   "id": "golos-1-02-tam-gde-poyot-voda",
+   "title": "Там, где поёт вода",
+   "artist": "Саша",
+   "world": "golos",
+   "worldTitle": "Голос",
+   "disc": "Голос",
+   "discNames": {
+    "es": "Голос",
+    "ru": "Голос",
+    "en": "Голос",
+    "it": "Голос"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 238,
+   "src": "audio/music/02-tam-gde-poyot-voda.mp3"
+  },
+  {
+   "id": "piramidy-1-01-epicheskij-poceluj",
+   "title": "Эпический поцелуй",
+   "world": "piramidy",
+   "worldTitle": "Дикий час: Тайна пирамид",
+   "disc": "Дикий час: Тайна пирамид",
+   "discNames": {
+    "es": "Дикий час: Тайна пирамид",
+    "ru": "Дикий час: Тайна пирамид",
+    "en": "Дикий час: Тайна пирамид",
+    "it": "Дикий час: Тайна пирамид"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 213,
+   "src": "audio/music/01-epicheskij-poceluj.mp3"
+  },
+  {
+   "id": "piramidy-1-02-ognennaya-igra",
+   "title": "Огненная игра",
+   "world": "piramidy",
+   "worldTitle": "Дикий час: Тайна пирамид",
+   "disc": "Дикий час: Тайна пирамид",
+   "discNames": {
+    "es": "Дикий час: Тайна пирамид",
+    "ru": "Дикий час: Тайна пирамид",
+    "en": "Дикий час: Тайна пирамид",
+    "it": "Дикий час: Тайна пирамид"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 151,
+   "src": "audio/music/02-ognennaya-igra.mp3"
+  },
+  {
+   "id": "piramidy-1-03-kralica",
+   "title": "Кралица",
+   "world": "piramidy",
+   "worldTitle": "Дикий час: Тайна пирамид",
+   "disc": "Дикий час: Тайна пирамид",
+   "discNames": {
+    "es": "Дикий час: Тайна пирамид",
+    "ru": "Дикий час: Тайна пирамид",
+    "en": "Дикий час: Тайна пирамид",
+    "it": "Дикий час: Тайна пирамид"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 162,
+   "src": "audio/music/03-kralica.mp3"
+  },
+  {
+   "id": "piramidy-1-04-probuzhdenie-lyubvi",
+   "title": "Пробуждение любви",
+   "world": "piramidy",
+   "worldTitle": "Дикий час: Тайна пирамид",
+   "disc": "Дикий час: Тайна пирамид",
+   "discNames": {
+    "es": "Дикий час: Тайна пирамид",
+    "ru": "Дикий час: Тайна пирамид",
+    "en": "Дикий час: Тайна пирамид",
+    "it": "Дикий час: Тайна пирамид"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 233,
+   "src": "audio/music/04-probuzhdenie-lyubvi.mp3"
+  },
+  {
+   "id": "ru-new-snezhnoe-serdce",
+   "title": "Снежное сердце",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 170,
+   "src": "audio/music/snezhnoe-serdce.mp3"
+  },
+  {
+   "id": "ru-new-spyashchaya-krasavica",
+   "title": "Спящая красавица",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 210,
+   "src": "audio/music/spyashchaya-krasavica.mp3"
+  },
+  {
+   "id": "ru-new-kosmicheskij-snegopad",
+   "title": "Космический снегопад",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "program": "fixed-time",
+   "duration": 268,
+   "src": "audio/music/kosmicheskij-snegopad.mp3"
+  },
+  {
+   "id": "ru-new-ty-ne-lyubila",
+   "title": "Ты не любила",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 151,
+   "src": "audio/music/ty-ne-lyubila.mp3"
+  },
+  {
+   "id": "ru-new-gorod-na-pauze",
+   "title": "Город на паузе",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "★ ПРЕМЬЕРА! Новая песня",
+   "discNames": {
+    "ru": "★ ПРЕМЬЕРА! Новая песня"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "program": "fixed-time",
+   "duration": 242,
+   "src": "audio/music/gorod-na-pauze.mp3"
+  },
+  {
+   "id": "rv-v-chetyre-ruki-volny-lyubvi",
+   "title": "В четыре руки",
+   "artist": "Luis Fader",
+   "series": "Романтический вечер",
+   "issue": "Волны любви · В четыре руки",
+   "desc": "Рассказ об альбоме «В четыре руки» из цикла «Волны любви» под музыку из этого же альбома.",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "В четыре руки",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "A",
+   "program": "romanticheskij-vecher",
+   "duration": 289,
+   "src": "audio/programs/v-chetyre-ruki-volny-lyubvi.mp3"
+  }
+ ]
+}

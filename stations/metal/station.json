@@ -62,14 +62,15 @@
   "songSeparationMin": 10,
   "maxPerDay": 999,
   "varietyPower": 2,
-  "maxSameWorldInRow": 2,
+  "maxSameWorldInRow": 99,
   "songsBetweenPodcasts": [
    4,
    7
   ],
   "gapSec": 3,
   "trackMaxPerDay": {},
-  "_note": "Пока песен мало (5): разнос повторов 10 минут и без дневного лимита. Когда песен станет 30+, вернуть songSeparationMin: 90 и maxPerDay: 3, как на Radio Fader II."
+  "_note": "Пока песен мало (5): разнос повторов 10 минут и без дневного лимита. Когда песен станет 30+, вернуть songSeparationMin: 90 и maxPerDay: 3, как на Radio Fader II.",
+  "_noteWorld": "Все песни — одна группа (Fuerza turquesa, один world): ограничение подряд снято."
  },
  "_logic": "Ночь — симфоническое и баллады, утро — пауэр (будит), день — хэви и пауэр (драйв), вечер — эпические саги, поздний вечер — симфонический рок.",
  "dayparts": [

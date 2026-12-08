@@ -79,13 +79,15 @@ const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm(b.at), songs: music.filte
 const XSL = [].concat(S.extraSpots || []).filter(x => x.items && x.items.length).map(x => ({ ...x, i: 0 }));
 // S.hourSpots: спот в начале каждого часа (между треками сразу после hh:00); позывной этого часа звучит после следующей песни/выпуска
 const HS = S.hourSpots && S.hourSpots.items && S.hourSpots.items.length ? { ...S.hourSpots, i: 0 } : null;
+const afterHourSong = new Set();
 const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
 // rules.maxPerDay: одна и та же песня — не больше N раз за сутки (считаются все песни дня, включая фиксированные)
 const MAXD = S.rules.maxPerDay || Infinity;
 let dayItems = [], dayScan = 0;
 const dayCnt = new Map();
 const playsToday = id => { while (dayScan < dayItems.length) { const x = dayItems[dayScan++]; if (x.type === "song") dayCnt.set(x.id, (dayCnt.get(x.id) || 0) + 1); } return dayCnt.get(id) || 0; };
-const capOk = t => playsToday(t.id) < MAXD;
+// S.rules.trackMaxPerDay: {id: N} — свой дневной лимит для отдельных треков
+const capOk = t => playsToday(t.id) < ((S.rules.trackMaxPerDay || {})[t.id] ?? MAXD);
 // rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
@@ -123,6 +125,7 @@ function chooseSong(part, absT, slot) {
   if (!c.length) c = pool.filter(t => ok(t, sepSec));
   if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
   if (!c.length) c = pool.filter(capOk);
+  if (!c.length) c = pool.filter(t => !(t.id in (S.rules.trackMaxPerDay || {})) || capOk(t)); // свой лимит трека держится даже когда всё остальное исчерпано
   if (!c.length) c = pool;
   return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
 }
@@ -156,6 +159,8 @@ for (let wd = 0; wd < 7; wd++) {
   for (const f of FIX) if (f.type === "song" && f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, (wd + 1) * DAY + f.at)); // и накануне поздно вечером
   // дополнительные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
   const nextXs = XSL.map(x => x.offsetMin * 60);
+  // песня после спота начала часа не звучит в ротации незадолго до своего часа
+  if (HS) for (const f of HS.after || []) if (!f.days || f.days.includes(wd)) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, wd * DAY + f.hour * 3600));
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
   let dayParts = parts;
   for (const sp of (S.specials || []).filter(x => x.days.includes(wd))) {
@@ -236,6 +241,10 @@ for (let wd = 0; wd < 7; wd++) {
           HS.i++;
           items.push({ t, type: "spot", id: x.id, part: part.name, hour: true });
           t += x.duration + GAP;
+          // hourSpots.after: [{hour, id}] — в этот час сразу после спота звучит эта песня (позывной — уже после неё)
+          const af = (HS.after || []).find(f => f.hour === Math.floor(t / 3600) % 24 && (!f.days || f.days.includes(wd)));
+          const afs = af && music.find(m => m.id === af.id);
+          if (afs) { items.push({ t, type: "song", id: afs.id, part: part.name }); lastPlayed.set(afs.id, wd * DAY + t); t += afs.duration + GAP; afterHourSong.add(afs.id); }
           nextHour = (Math.floor(t / 3600) + 1) * 3600;
           continue;
         }
@@ -300,6 +309,9 @@ for (let wd = 0; wd < 7; wd++) {
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
         else { pend.done = true; if (pend.at - t <= 20) t = pend.at; t = pushFix(items, pend, t, part, wd); since = 0; continue; }
       }
+      // S.trackIntros: [{track, spot}] — спот звучит прямо перед этим треком, где бы тот ни стоял (если помещается)
+      const intro = (S.trackIntros || []).find(x => x.track === s.id);
+      if (intro && intro.spot.duration + GAP + s.duration + GAP <= rem) { items.push({ t, type: "spot", id: intro.spot.id, part: part.name }); t += intro.spot.duration + GAP; }
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
@@ -308,6 +320,19 @@ for (let wd = 0; wd < 7; wd++) {
     if (k < list.length) console.warn(`день ${wd}, «${part.name}»: не поместилось ${list.length - k} выпуск(ов)`);
   }
   days.push({ weekday: wd, items });
+}
+
+// S.music.swaps: разовая замена трека в готовой сетке, без пересчёта остального дня
+// {day, at:"HH:MM", from:id, to:id}: первый from не раньше at; следующие элементы сдвигаются на разницу длительностей до ближайшего фиксированного/конца часа
+for (const w of (S.music.swaps || [])) {
+  const d = days.find(x => x.weekday === w.day); if (!d) continue;
+  const at = hm(w.at), i = d.items.findIndex(x => x.t >= at && x.id === w.from);
+  const to = music.find(x => x.id === w.to), fr = music.find(x => x.id === w.from);
+  if (i < 0 || !to || !fr) { console.warn("swap не найден:", w.from, "→", w.to); continue; }
+  d.items[i].id = to.id; pool.includes(to) || pool.push(to);
+  const delta = to.duration - fr.duration;
+  const stop = d.items.findIndex((x, k) => k > i && FIX.some(f => f.days.includes(w.day) && Math.abs(f.at - x.t) < 1));
+  for (let k = i + 1; k < (stop < 0 ? d.items.length : stop); k++) d.items[k].t += delta;
 }
 
 // ---------- запись ----------
@@ -321,6 +346,8 @@ for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.i
 for (const b of AB) for (const x of b.ads) if (used.has(x.id)) library[x.id] = { title: S.name, from: (b.label || S.strings.spot) + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const b of AB) for (const x of b.songs) if (used.has(x.id) && !library[x.id]) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 for (const X of XSL) for (const x of X.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
+for (const id of afterHourSong) { const x = music.find(m => m.id === id); if (x && used.has(id) && !library[id]) library[id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src }; }
+for (const x of (S.trackIntros || []).map(i => i.spot)) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };

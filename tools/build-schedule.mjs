@@ -81,6 +81,7 @@ const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
 const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
 const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
 let calmI = 0, dayI = 0;
+const songsSinceSpot = items => { let n = 0; for (let i = items.length - 1; i >= 0 && items[i].type !== "spot"; i--) if (items[i].type === "song") n++; return n; };
 // рекламные блоки (S.adBlocks): в заданное время — реклама, N песен, реклама, N песен… (каждая реклама раз в день)
 const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm(b.at), songs: music.filter(t => t.voice === "song" && (b.songWorlds || []).includes(t.world)) }));
 // S.extraSpots: один набор или список наборов, у каждого свой everyMin/offsetMin и своя очередь
@@ -272,7 +273,9 @@ for (let wd = 0; wd < 7; wd++) {
           continue;
         }
       }
-      if (SP && !progQ.length && !afterProg && !prevHour && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
+      // spots.everySongs: позывной после каждых N песен (вместо «каждые everyMin минут»)
+      const spotDue = SP && (SP.everySongs ? songsSinceSpot(items) >= SP.everySongs : t >= nextSpot);
+      if (SP && !progQ.length && !afterProg && !prevHour && spotDue && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут (или N песен), между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];

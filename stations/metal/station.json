@@ -147,5 +147,19 @@
    "podcasts": 0
   }
  ],
- "_noteSpots": "Позывных пока нет. Когда Луис запишет позывные Fader Metal: \"spots\": {\"everyMin\": 20, \"calmFrom\": 0.3, \"items\": [{id, music, mood: calm|upbeat, duration, src: audio/metal/spots/…}]}."
+ "spots": {
+  "_note": "Луис, 2026-12-08: спот «Тьма» (голос ElevenLabs + музыка «Наша Утопия» под ним) — после каждых двух песен.",
+  "everySongs": 2,
+  "everyMin": 60,
+  "calmFrom": 2,
+  "items": [
+   {
+    "id": "spot-metal-tma",
+    "music": "Тьма",
+    "mood": "upbeat",
+    "duration": 25.73,
+    "src": "audio/metal/spots/spot-fader-metal-tma.mp3"
+   }
+  ]
+ }
 }

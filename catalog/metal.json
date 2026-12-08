@@ -91,6 +91,19 @@
    "mood": "E",
    "duration": 312,
    "src": "audio/metal/nasha-utopiya.mp3"
+  },
+  {
+   "id": "metal-serdce-utopii",
+   "title": "Сердце Утопии",
+   "artist": "Fuerza turquesa",
+   "world": "fuerza-turquesa",
+   "worldTitle": "Fuerza turquesa",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "E",
+   "duration": 190,
+   "src": "audio/metal/serdce-utopii.mp3"
   }
  ],
  "_moodNote": "Жанр (mood) пока у всех H — временно, ждём от Луиса: хэви, пауэр, эпик, симфонический или баллада."

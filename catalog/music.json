@@ -1296,6 +1296,24 @@
    "program": "romanticheskij-vecher",
    "duration": 289,
    "src": "audio/programs/v-chetyre-ruki-volny-lyubvi.mp3"
+  },
+  {
+   "id": "severnaya-1-05",
+   "title": "Статуя плачет",
+   "world": "severnaya",
+   "worldTitle": "Северная любовь",
+   "disc": "Северная любовь",
+   "discNames": {
+    "es": "Северная любовь",
+    "ru": "Северная любовь",
+    "en": "Северная любовь",
+    "it": "Северная любовь"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "L",
+   "duration": 149,
+   "src": "audio/music/severnaya-05-statuya-plachet.mp3"
   }
  ]
 }

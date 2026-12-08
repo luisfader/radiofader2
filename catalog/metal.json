@@ -1,0 +1,17 @@
+{
+ "note": "Fader Metal: тяжёлый, пауэр- и эпик-метал, симфонический рок Луиса Фадера. Аудио — audio/metal/. mood: H — хэви (тяжёлое, рифф), P — пауэр (быстрое, гимн), E — эпик (сага, битва), S — симфонический рок (оркестр, хор), B — баллада. voice: song или instrumental.",
+ "_example": {
+  "id": "metal-01-primer",
+  "title": "Название песни",
+  "artist": "Luis Fader",
+  "world": "metal-album-1",
+  "worldTitle": "Название альбома",
+  "disc": "Название альбома",
+  "worldLang": "metal",
+  "voice": "song",
+  "mood": "P",
+  "duration": 245,
+  "src": "audio/metal/01-primer.mp3"
+ },
+ "tracks": []
+}

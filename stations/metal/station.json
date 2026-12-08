@@ -59,8 +59,8 @@
   "fixed": []
  },
  "rules": {
-  "songSeparationMin": 90,
-  "maxPerDay": 3,
+  "songSeparationMin": 10,
+  "maxPerDay": 999,
   "varietyPower": 2,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [
@@ -68,7 +68,8 @@
    7
   ],
   "gapSec": 3,
-  "trackMaxPerDay": {}
+  "trackMaxPerDay": {},
+  "_note": "Пока песен мало (5): разнос повторов 10 минут и без дневного лимита. Когда песен станет 30+, вернуть songSeparationMin: 90 и maxPerDay: 3, как на Radio Fader II."
  },
  "_logic": "Ночь — симфоническое и баллады, утро — пауэр (будит), день — хэви и пауэр (драйв), вечер — эпические саги, поздний вечер — симфонический рок.",
  "dayparts": [

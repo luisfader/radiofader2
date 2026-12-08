@@ -13,5 +13,72 @@
   "duration": 245,
   "src": "audio/metal/01-primer.mp3"
  },
- "tracks": []
+ "tracks": [
+  {
+   "id": "metal-el-guerrero-en-moto",
+   "title": "El guerrero en moto",
+   "artist": "Luis Fader",
+   "world": "luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "H",
+   "duration": 239,
+   "src": "audio/metal/el-guerrero-en-moto.mp3"
+  },
+  {
+   "id": "metal-la-justicia",
+   "title": "La justicia",
+   "artist": "Proyecto R",
+   "world": "proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "H",
+   "duration": 216,
+   "src": "audio/metal/la-justicia.mp3"
+  },
+  {
+   "id": "metal-hambreador-de-almas",
+   "title": "Hambreador de almas",
+   "artist": "Exiliados",
+   "world": "exiliados",
+   "worldTitle": "Exiliados",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "H",
+   "duration": 222,
+   "src": "audio/metal/hambreador-de-almas.mp3"
+  },
+  {
+   "id": "metal-decadas-infames",
+   "title": "Décadas infames",
+   "artist": "Exilio preventivo",
+   "world": "exilio-preventivo",
+   "worldTitle": "Exilio preventivo",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "H",
+   "duration": 240,
+   "src": "audio/metal/decadas-infames.mp3"
+  },
+  {
+   "id": "metal-generacion-tiktok",
+   "title": "Generación TikTok",
+   "artist": "Luis Fader",
+   "world": "luis-fader-2",
+   "worldTitle": "Luis Fader",
+   "disc": "Fader Metal",
+   "worldLang": "metal",
+   "voice": "song",
+   "mood": "H",
+   "duration": 131,
+   "src": "audio/metal/generacion-tiktok.mp3"
+  }
+ ],
+ "_moodNote": "Жанр (mood) пока у всех H — временно, ждём от Луиса: хэви, пауэр, эпик, симфонический или баллада."
 }

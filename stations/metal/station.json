@@ -1,0 +1,151 @@
+{
+ "id": "metal",
+ "lang": "ru",
+ "timezone": "Europe/Moscow",
+ "seed": 666,
+ "name": "Fader Metal",
+ "tagline": "Хэви, пауэр- и эпик-метал и симфонический рок Луиса Фадера — круглые сутки",
+ "catalog": {
+  "music": "catalog/metal.json",
+  "podcasts": null
+ },
+ "strings": {
+  "listen": "Врубить",
+  "pause": "Пауза",
+  "live": "В эфире",
+  "now": "Сейчас звучит",
+  "next": "Далее",
+  "today": "Программа на сегодня",
+  "podcast": "Подкаст",
+  "song": "Песня",
+  "instrumental": "Инструментал",
+  "loading": "Разогреваем усилители…",
+  "error": "Струна лопнула — переключаемся…",
+  "volume": "Громкость",
+  "timeNote": "Время московское",
+  "weekdays": [
+   "Воскресенье",
+   "Понедельник",
+   "Вторник",
+   "Среда",
+   "Четверг",
+   "Пятница",
+   "Суббота"
+  ],
+  "from": "из",
+  "rerun": "повтор",
+  "spot": "Позывной"
+ },
+ "music": {
+  "worldLangs": [
+   "metal"
+  ],
+  "homeLangs": [
+   "metal"
+  ],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "intlAllDay": false,
+  "fixed": [],
+  "_note": "Только каталог catalog/metal.json (worldLang: \"metal\"). mood: H — хэви, P — пауэр, E — эпик, S — симфонический рок, B — баллада."
+ },
+ "podcasts": {
+  "langs": [],
+  "bigEpisodeMin": 600,
+  "exclude": [],
+  "repeatShort": false,
+  "fixed": []
+ },
+ "rules": {
+  "songSeparationMin": 10,
+  "maxPerDay": 999,
+  "varietyPower": 2,
+  "maxSameWorldInRow": 99,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ],
+  "gapSec": 3,
+  "trackMaxPerDay": {},
+  "_note": "Пока песен мало (5): разнос повторов 10 минут и без дневного лимита. Когда песен станет 30+, вернуть songSeparationMin: 90 и maxPerDay: 3, как на Radio Fader II.",
+  "_noteWorld": "Все песни — одна группа (Fuerza turquesa, один world): ограничение подряд снято."
+ },
+ "_logic": "Ночь — симфоническое и баллады, утро — пауэр (будит), день — хэви и пауэр (драйв), вечер — эпические саги, поздний вечер — симфонический рок.",
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "02:00",
+   "name": "Полночная месса",
+   "desc": "Полночь: симфонический рок, хоры и органы под луной.",
+   "moods": "SEB",
+   "instrumental": 0.3,
+   "podcasts": 0
+  },
+  {
+   "from": "02:00",
+   "to": "06:00",
+   "name": "Стража тёмных рыцарей",
+   "desc": "Глубокая ночь: баллады, инструменталы и неспешные саги.",
+   "moods": "BSE",
+   "instrumental": 0.5,
+   "podcasts": 0
+  },
+  {
+   "from": "06:00",
+   "to": "09:00",
+   "name": "Утренний штурм",
+   "desc": "Подъём! Быстрый пауэр-метал и гимны, чтобы проснуться.",
+   "moods": "PHE",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "09:00",
+   "to": "13:00",
+   "name": "Кузница",
+   "desc": "Тяжёлые риффы и пауэр: металл куётся, пока горячо.",
+   "moods": "HPE",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "13:00",
+   "to": "14:00",
+   "name": "Обеденный рифф",
+   "desc": "Бодрый хэви к обеду.",
+   "moods": "HP",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "14:00",
+   "to": "18:00",
+   "name": "Пауэр-драйв",
+   "desc": "День: самый быстрый и мощный пауэр- и хэви-метал.",
+   "moods": "PHE",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "18:00",
+   "to": "21:00",
+   "name": "Эпическая сага",
+   "desc": "Вечер: эпик-метал — битвы, легенды и герои.",
+   "moods": "ESP",
+   "instrumental": 0.15,
+   "podcasts": 0
+  },
+  {
+   "from": "21:00",
+   "to": "24:00",
+   "name": "Симфония ночи",
+   "desc": "Поздний вечер: симфонический рок и баллады.",
+   "moods": "SBE",
+   "instrumental": 0.25,
+   "podcasts": 0
+  }
+ ],
+ "_noteSpots": "Позывных пока нет. Когда Луис запишет позывные Fader Metal: \"spots\": {\"everyMin\": 20, \"calmFrom\": 0.3, \"items\": [{id, music, mood: calm|upbeat, duration, src: audio/metal/spots/…}]}."
+}

@@ -11,8 +11,11 @@ import fs from "node:fs";
 const id = process.argv[2] || "ru";
 const dir = `stations/${id}`;
 const S = JSON.parse(fs.readFileSync(`${dir}/station.json`, "utf8"));
-const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
-const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
+// у станции может быть свой каталог: station.json → "catalog": {"music": "catalog/metal.json", "podcasts": null}
+// (podcasts: null — станция без подкастов)
+const CAT = Object.assign({ music: "catalog/music.json", podcasts: "catalog/podcasts.json" }, S.catalog || {});
+const music = JSON.parse(fs.readFileSync(CAT.music, "utf8")).tracks;
+const pods = CAT.podcasts ? JSON.parse(fs.readFileSync(CAT.podcasts, "utf8")).episodes : [];
 const DAY = 86400;
 const hm = s => { const [h, m] = s.split(":").map(Number); return h * 3600 + m * 60; };
 const clock = t => { t = Math.round(t) % DAY; return String(Math.floor(t / 3600)).padStart(2, "0") + ":" + String(Math.floor(t / 60) % 60).padStart(2, "0"); };
@@ -62,6 +65,11 @@ const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.e
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
 const shortEps = eps.filter(p => p.duration < bigMin);
+
+if (!pool.length) {
+  console.error(`${CAT.music}: в каталоге станции ${S.name} пока нет песен — программа не собрана. Добавьте треки и запустите снова.`);
+  process.exit(1);
+}
 
 const parts = S.dayparts.map(p => ({ ...p, a: hm(p.from), b: hm(p.to) }));
 const bigSlots = parts.reduce((n, p) => n + (p.big || 0), 0);

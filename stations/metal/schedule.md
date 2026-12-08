@@ -21,2451 +21,3407 @@
 
 **Полночная месса**
 
-- 00:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:08 📻 _Позывной · Тьма_
+- 00:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:15 📻 _Позывной · Тьма_
+- 00:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:25 📻 _Позывной · Тьма_
+- 00:26 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:33 📻 _Позывной · Тьма_
+- 00:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:41 📻 _Позывной · Тьма_
+- 00:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:51 📻 _Позывной · Тьма_
 - 00:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:59 📻 _Позывной · Тьма_
+- 00:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:08 📻 _Позывной · Тьма_
+- 01:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:14 📻 _Позывной · Тьма_
+- 01:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:24 📻 _Позывной · Тьма_
+- 01:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:33 📻 _Позывной · Тьма_
+- 01:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:39 📻 _Позывной · Тьма_
+- 01:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 01:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:49 📻 _Позывной · Тьма_
+- 01:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:56 📻 _Позывной · Тьма_
+- 01:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Стража тёмных рыцарей**
 
-- 02:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:10 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:06 📻 _Позывной · Тьма_
+- 02:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:13 📻 _Позывной · Тьма_
+- 02:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:23 📻 _Позывной · Тьма_
+- 02:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:30 📻 _Позывной · Тьма_
+- 02:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:40 📻 _Позывной · Тьма_
+- 02:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:47 📻 _Позывной · Тьма_
+- 02:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:57 📻 _Позывной · Тьма_
+- 02:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:05 📻 _Позывной · Тьма_
+- 03:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:11 📻 _Позывной · Тьма_
+- 03:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 03:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:20 📻 _Позывной · Тьма_
+- 03:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:27 📻 _Позывной · Тьма_
+- 03:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:36 📻 _Позывной · Тьма_
+- 03:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:42 📻 _Позывной · Тьма_
+- 03:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:51 📻 _Позывной · Тьма_
+- 03:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:00 📻 _Позывной · Тьма_
+- 04:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:09 📻 _Позывной · Тьма_
+- 04:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:18 📻 _Позывной · Тьма_
+- 04:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:25 📻 _Позывной · Тьма_
+- 04:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:34 📻 _Позывной · Тьма_
+- 04:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:41 📻 _Позывной · Тьма_
+- 04:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:48 📻 _Позывной · Тьма_
+- 04:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:57 📻 _Позывной · Тьма_
+- 04:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:06 📻 _Позывной · Тьма_
+- 05:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:13 📻 _Позывной · Тьма_
+- 05:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:20 📻 _Позывной · Тьма_
+- 05:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:27 📻 _Позывной · Тьма_
+- 05:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:35 📻 _Позывной · Тьма_
+- 05:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:44 📻 _Позывной · Тьма_
+- 05:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:52 📻 _Позывной · Тьма_
+- 05:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:58 📻 _Позывной · Тьма_
+- 05:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Утренний штурм**
 
-- 06:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 07:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 07:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:08 📻 _Позывной · Тьма_
+- 06:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:16 📻 _Позывной · Тьма_
+- 06:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:23 📻 _Позывной · Тьма_
+- 06:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:32 📻 _Позывной · Тьма_
+- 06:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:39 📻 _Позывной · Тьма_
+- 06:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:49 📻 _Позывной · Тьма_
+- 06:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:56 📻 _Позывной · Тьма_
+- 06:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:04 📻 _Позывной · Тьма_
+- 07:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:14 📻 _Позывной · Тьма_
+- 07:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:22 📻 _Позывной · Тьма_
+- 07:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:28 📻 _Позывной · Тьма_
+- 07:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:37 📻 _Позывной · Тьма_
+- 07:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:43 📻 _Позывной · Тьма_
+- 07:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:51 📻 _Позывной · Тьма_
+- 07:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:58 📻 _Позывной · Тьма_
+- 07:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:05 📻 _Позывной · Тьма_
+- 08:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:12 📻 _Позывной · Тьма_
 - 08:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:20 📻 _Позывной · Тьма_
+- 08:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:26 📻 _Позывной · Тьма_
+- 08:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:34 📻 _Позывной · Тьма_
+- 08:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 08:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:42 📻 _Позывной · Тьма_
+- 08:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:49 📻 _Позывной · Тьма_
+- 08:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:56 📻 _Позывной · Тьма_
+- 08:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Кузница**
 
-- 09:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 09:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 09:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 09:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 09:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:05 📻 _Позывной · Тьма_
+- 09:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:11 📻 _Позывной · Тьма_
+- 09:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:18 📻 _Позывной · Тьма_
+- 09:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:26 📻 _Позывной · Тьма_
+- 09:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:32 📻 _Позывной · Тьма_
+- 09:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:41 📻 _Позывной · Тьма_
+- 09:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:47 📻 _Позывной · Тьма_
+- 09:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:55 📻 _Позывной · Тьма_
+- 09:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:02 📻 _Позывной · Тьма_
+- 10:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:10 📻 _Позывной · Тьма_
+- 10:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:18 📻 _Позывной · Тьма_
+- 10:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 10:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:26 📻 _Позывной · Тьма_
+- 10:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:34 📻 _Позывной · Тьма_
+- 10:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:43 📻 _Позывной · Тьма_
+- 10:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 10:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:22 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 11:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:51 📻 _Позывной · Тьма_
+- 10:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:00 📻 _Позывной · Тьма_
+- 11:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:07 📻 _Позывной · Тьма_
+- 11:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 11:14 📻 _Позывной · Тьма_
+- 11:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:23 📻 _Позывной · Тьма_
+- 11:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:31 📻 _Позывной · Тьма_
+- 11:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:39 📻 _Позывной · Тьма_
+- 11:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:47 📻 _Позывной · Тьма_
+- 11:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:57 📻 _Позывной · Тьма_
+- 11:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:04 📻 _Позывной · Тьма_
 - 12:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:12 📻 _Позывной · Тьма_
+- 12:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 12:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:22 📻 _Позывной · Тьма_
+- 12:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:28 📻 _Позывной · Тьма_
+- 12:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:35 📻 _Позывной · Тьма_
+- 12:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 12:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:44 📻 _Позывной · Тьма_
+- 12:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:51 📻 _Позывной · Тьма_
+- 12:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:59 📻 _Позывной · Тьма_
 
 **Обеденный рифф**
 
-- 13:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:07 📻 _Позывной · Тьма_
+- 13:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:16 📻 _Позывной · Тьма_
+- 13:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:24 📻 _Позывной · Тьма_
+- 13:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:30 📻 _Позывной · Тьма_
+- 13:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:39 📻 _Позывной · Тьма_
+- 13:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:45 📻 _Позывной · Тьма_
+- 13:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:52 📻 _Позывной · Тьма_
+- 13:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Пауэр-драйв**
 
-- 14:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:00 📻 _Позывной · Тьма_
+- 14:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:05 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:08 📻 _Позывной · Тьма_
+- 14:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:17 📻 _Позывной · Тьма_
+- 14:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:23 📻 _Позывной · Тьма_
+- 14:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:33 📻 _Позывной · Тьма_
+- 14:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:43 📻 _Позывной · Тьма_
+- 14:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:51 📻 _Позывной · Тьма_
+- 14:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:59 📻 _Позывной · Тьма_
+- 14:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:06 📻 _Позывной · Тьма_
+- 15:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:14 📻 _Позывной · Тьма_
+- 15:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:20 📻 _Позывной · Тьма_
+- 15:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:30 📻 _Позывной · Тьма_
+- 15:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:37 📻 _Позывной · Тьма_
+- 15:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:45 📻 _Позывной · Тьма_
 - 15:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:53 📻 _Позывной · Тьма_
+- 15:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:00 📻 _Позывной · Тьма_
+- 16:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:07 📻 _Позывной · Тьма_
+- 16:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:15 📻 _Позывной · Тьма_
+- 16:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:23 📻 _Позывной · Тьма_
+- 16:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:30 📻 _Позывной · Тьма_
+- 16:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:38 📻 _Позывной · Тьма_
+- 16:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:45 📻 _Позывной · Тьма_
+- 16:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:52 📻 _Позывной · Тьма_
+- 16:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:00 📻 _Позывной · Тьма_
+- 17:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:08 📻 _Позывной · Тьма_
+- 17:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:17 📻 _Позывной · Тьма_
+- 17:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:24 📻 _Позывной · Тьма_
+- 17:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:34 📻 _Позывной · Тьма_
+- 17:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:40 📻 _Позывной · Тьма_
+- 17:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:50 📻 _Позывной · Тьма_
+- 17:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:56 📻 _Позывной · Тьма_
+- 17:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Эпическая сага**
 
-- 18:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:05 📻 _Позывной · Тьма_
+- 18:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:15 📻 _Позывной · Тьма_
+- 18:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:21 📻 _Позывной · Тьма_
+- 18:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:30 📻 _Позывной · Тьма_
+- 18:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:39 📻 _Позывной · Тьма_
+- 18:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:47 📻 _Позывной · Тьма_
+- 18:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:56 📻 _Позывной · Тьма_
+- 18:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:03 📻 _Позывной · Тьма_
+- 19:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:12 📻 _Позывной · Тьма_
+- 19:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:22 📻 _Позывной · Тьма_
 - 19:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 19:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:27 📻 _Позывной · Тьма_
+- 19:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:36 📻 _Позывной · Тьма_
+- 19:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:44 📻 _Позывной · Тьма_
+- 19:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:52 📻 _Позывной · Тьма_
+- 19:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:01 📻 _Позывной · Тьма_
+- 20:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:11 📻 _Позывной · Тьма_
+- 20:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 20:18 📻 _Позывной · Тьма_
+- 20:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:27 📻 _Позывной · Тьма_
+- 20:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:37 📻 _Позывной · Тьма_
+- 20:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:45 📻 _Позывной · Тьма_
+- 20:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:54 📻 _Позывной · Тьма_
 - 20:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 20:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Симфония ночи**
 
-- 21:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:03 📻 _Позывной · Тьма_
+- 21:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:10 📻 _Позывной · Тьма_
+- 21:10 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 21:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:18 📻 _Позывной · Тьма_
+- 21:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:26 📻 _Позывной · Тьма_
+- 21:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 21:35 📻 _Позывной · Тьма_
+- 21:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:41 📻 _Позывной · Тьма_
+- 21:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 21:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:51 📻 _Позывной · Тьма_
 - 21:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:59 📻 _Позывной · Тьма_
+- 21:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:07 📻 _Позывной · Тьма_
+- 22:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:14 📻 _Позывной · Тьма_
 - 22:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 22:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:24 📻 _Позывной · Тьма_
+- 22:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:32 📻 _Позывной · Тьма_
+- 22:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:41 📻 _Позывной · Тьма_
+- 22:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:50 📻 _Позывной · Тьма_
+- 22:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:57 📻 _Позывной · Тьма_
 - 22:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 23:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:06 📻 _Позывной · Тьма_
+- 23:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:14 📻 _Позывной · Тьма_
+- 23:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:22 📻 _Позывной · Тьма_
+- 23:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:30 📻 _Позывной · Тьма_
+- 23:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:39 📻 _Позывной · Тьма_
+- 23:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:47 📻 _Позывной · Тьма_
+- 23:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:57 📻 _Позывной · Тьма_
+- 23:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 
 ## Вторник
 
 **Полночная месса**
 
-- 00:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:08 📻 _Позывной · Тьма_
+- 00:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:17 📻 _Позывной · Тьма_
 - 00:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:25 📻 _Позывной · Тьма_
+- 00:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:32 📻 _Позывной · Тьма_
+- 00:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:41 📻 _Позывной · Тьма_
+- 00:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:47 📻 _Позывной · Тьма_
+- 00:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:56 📻 _Позывной · Тьма_
+- 00:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 01:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:04 📻 _Позывной · Тьма_
+- 01:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:13 📻 _Позывной · Тьма_
+- 01:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:21 📻 _Позывной · Тьма_
+- 01:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:29 📻 _Позывной · Тьма_
+- 01:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:36 📻 _Позывной · Тьма_
+- 01:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:43 📻 _Позывной · Тьма_
+- 01:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:50 📻 _Позывной · Тьма_
+- 01:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Стража тёмных рыцарей**
 
+- 02:00 📻 _Позывной · Тьма_
 - 02:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:07 📻 _Позывной · Тьма_
+- 02:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:17 📻 _Позывной · Тьма_
+- 02:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:24 📻 _Позывной · Тьма_
+- 02:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:33 📻 _Позывной · Тьма_
+- 02:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:43 📻 _Позывной · Тьма_
+- 02:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:50 📻 _Позывной · Тьма_
+- 02:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:00 📻 _Позывной · Тьма_
+- 03:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:10 📻 _Позывной · Тьма_
+- 03:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:15 📻 _Позывной · Тьма_
+- 03:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:25 📻 _Позывной · Тьма_
+- 03:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:32 📻 _Позывной · Тьма_
+- 03:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:41 📻 _Позывной · Тьма_
+- 03:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:49 📻 _Позывной · Тьма_
+- 03:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:58 📻 _Позывной · Тьма_
+- 03:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:06 📻 _Позывной · Тьма_
+- 04:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:16 📻 _Позывной · Тьма_
+- 04:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:25 📻 _Позывной · Тьма_
+- 04:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:33 📻 _Позывной · Тьма_
+- 04:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:42 📻 _Позывной · Тьма_
+- 04:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:48 📻 _Позывной · Тьма_
+- 04:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:58 📻 _Позывной · Тьма_
+- 04:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:07 📻 _Позывной · Тьма_
+- 05:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:13 📻 _Позывной · Тьма_
+- 05:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:22 📻 _Позывной · Тьма_
+- 05:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:30 📻 _Позывной · Тьма_
+- 05:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:39 📻 _Позывной · Тьма_
+- 05:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:46 📻 _Позывной · Тьма_
+- 05:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:54 📻 _Позывной · Тьма_
+- 05:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Утренний штурм**
 
-- 06:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 06:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:03 📻 _Позывной · Тьма_
+- 06:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:10 📻 _Позывной · Тьма_
+- 06:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:18 📻 _Позывной · Тьма_
+- 06:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:27 📻 _Позывной · Тьма_
+- 06:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:35 📻 _Позывной · Тьма_
+- 06:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:43 📻 _Позывной · Тьма_
+- 06:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:49 📻 _Позывной · Тьма_
+- 06:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:58 📻 _Позывной · Тьма_
+- 06:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:04 📻 _Позывной · Тьма_
+- 07:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:12 📻 _Позывной · Тьма_
+- 07:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:20 📻 _Позывной · Тьма_
+- 07:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:29 📻 _Позывной · Тьма_
+- 07:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:37 📻 _Позывной · Тьма_
+- 07:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:45 📻 _Позывной · Тьма_
+- 07:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:53 📻 _Позывной · Тьма_
+- 07:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:01 📻 _Позывной · Тьма_
 - 08:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 08:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:09 📻 _Позывной · Тьма_
+- 08:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:17 📻 _Позывной · Тьма_
+- 08:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:25 📻 _Позывной · Тьма_
+- 08:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:33 📻 _Позывной · Тьма_
+- 08:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:40 📻 _Позывной · Тьма_
+- 08:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 08:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:47 📻 _Позывной · Тьма_
+- 08:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:55 📻 _Позывной · Тьма_
+- 08:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 
 **Кузница**
 
-- 09:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 09:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 09:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:02 📻 _Позывной · Тьма_
+- 09:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:10 📻 _Позывной · Тьма_
+- 09:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:17 📻 _Позывной · Тьма_
+- 09:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:25 📻 _Позывной · Тьма_
+- 09:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 09:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:32 📻 _Позывной · Тьма_
+- 09:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:39 📻 _Позывной · Тьма_
+- 09:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:46 📻 _Позывной · Тьма_
+- 09:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:54 📻 _Позывной · Тьма_
+- 09:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:01 📻 _Позывной · Тьма_
+- 10:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:09 📻 _Позывной · Тьма_
+- 10:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:17 📻 _Позывной · Тьма_
+- 10:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:24 📻 _Позывной · Тьма_
+- 10:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:32 📻 _Позывной · Тьма_
+- 10:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 10:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:39 📻 _Позывной · Тьма_
+- 10:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:47 📻 _Позывной · Тьма_
+- 10:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:55 📻 _Позывной · Тьма_
+- 10:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:02 📻 _Позывной · Тьма_
+- 11:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:10 📻 _Позывной · Тьма_
 - 11:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:22 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 11:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:17 📻 _Позывной · Тьма_
+- 11:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:25 📻 _Позывной · Тьма_
+- 11:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:33 📻 _Позывной · Тьма_
+- 11:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:42 📻 _Позывной · Тьма_
+- 11:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:51 📻 _Позывной · Тьма_
+- 11:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:59 📻 _Позывной · Тьма_
+- 12:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:06 📻 _Позывной · Тьма_
+- 12:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:14 📻 _Позывной · Тьма_
+- 12:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:21 📻 _Позывной · Тьма_
+- 12:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:27 📻 _Позывной · Тьма_
+- 12:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:35 📻 _Позывной · Тьма_
+- 12:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:42 📻 _Позывной · Тьма_
+- 12:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:49 📻 _Позывной · Тьма_
+- 12:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:56 📻 _Позывной · Тьма_
+- 12:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Обеденный рифф**
 
-- 13:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 13:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:04 📻 _Позывной · Тьма_
+- 13:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:10 📻 _Позывной · Тьма_
+- 13:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:19 📻 _Позывной · Тьма_
+- 13:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:27 📻 _Позывной · Тьма_
+- 13:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:35 📻 _Позывной · Тьма_
+- 13:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:44 📻 _Позывной · Тьма_
+- 13:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:52 📻 _Позывной · Тьма_
+- 13:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Пауэр-драйв**
 
-- 14:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:05 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:02 📻 _Позывной · Тьма_
+- 14:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:10 📻 _Позывной · Тьма_
+- 14:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:19 📻 _Позывной · Тьма_
+- 14:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:25 📻 _Позывной · Тьма_
+- 14:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:34 📻 _Позывной · Тьма_
+- 14:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:42 📻 _Позывной · Тьма_
+- 14:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:50 📻 _Позывной · Тьма_
+- 14:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:58 📻 _Позывной · Тьма_
+- 14:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:06 📻 _Позывной · Тьма_
+- 15:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:12 📻 _Позывной · Тьма_
+- 15:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:22 📻 _Позывной · Тьма_
+- 15:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:30 📻 _Позывной · Тьма_
+- 15:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:37 📻 _Позывной · Тьма_
+- 15:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:45 📻 _Позывной · Тьма_
+- 15:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:53 📻 _Позывной · Тьма_
+- 15:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:01 📻 _Позывной · Тьма_
+- 16:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:08 📻 _Позывной · Тьма_
+- 16:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:17 📻 _Позывной · Тьма_
+- 16:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:24 📻 _Позывной · Тьма_
+- 16:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:32 📻 _Позывной · Тьма_
+- 16:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:39 📻 _Позывной · Тьма_
+- 16:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:46 📻 _Позывной · Тьма_
+- 16:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:55 📻 _Позывной · Тьма_
+- 16:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:02 📻 _Позывной · Тьма_
+- 17:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:11 📻 _Позывной · Тьма_
+- 17:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:20 📻 _Позывной · Тьма_
+- 17:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:28 📻 _Позывной · Тьма_
+- 17:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:37 📻 _Позывной · Тьма_
+- 17:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:45 📻 _Позывной · Тьма_
+- 17:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:51 📻 _Позывной · Тьма_
 - 17:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:58 📻 _Позывной · Тьма_
+- 17:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 
 **Эпическая сага**
 
-- 18:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 18:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:07 📻 _Позывной · Тьма_
+- 18:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:13 📻 _Позывной · Тьма_
+- 18:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:22 📻 _Позывной · Тьма_
+- 18:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:32 📻 _Позывной · Тьма_
+- 18:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:38 📻 _Позывной · Тьма_
+- 18:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:47 📻 _Позывной · Тьма_
+- 18:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:56 📻 _Позывной · Тьма_
+- 18:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:04 📻 _Позывной · Тьма_
+- 19:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 19:13 📻 _Позывной · Тьма_
+- 19:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:22 📻 _Позывной · Тьма_
+- 19:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:30 📻 _Позывной · Тьма_
+- 19:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 19:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:39 📻 _Позывной · Тьма_
+- 19:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:43 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:47 📻 _Позывной · Тьма_
+- 19:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:56 📻 _Позывной · Тьма_
+- 19:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:05 📻 _Позывной · Тьма_
+- 20:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:12 📻 _Позывной · Тьма_
+- 20:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:21 📻 _Позывной · Тьма_
+- 20:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:29 📻 _Позывной · Тьма_
+- 20:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:38 📻 _Позывной · Тьма_
+- 20:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 20:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:51 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:47 📻 _Позывной · Тьма_
+- 20:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 20:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:55 📻 _Позывной · Тьма_
+- 20:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Симфония ночи**
 
-- 21:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:04 📻 _Позывной · Тьма_
+- 21:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:12 📻 _Позывной · Тьма_
+- 21:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 21:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:20 📻 _Позывной · Тьма_
+- 21:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 21:29 📻 _Позывной · Тьма_
 - 21:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:38 📻 _Позывной · Тьма_
+- 21:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 21:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:46 📻 _Позывной · Тьма_
+- 21:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:55 📻 _Позывной · Тьма_
+- 21:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:03 📻 _Позывной · Тьма_
+- 22:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:11 📻 _Позывной · Тьма_
+- 22:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:20 📻 _Позывной · Тьма_
+- 22:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 22:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:26 📻 _Позывной · Тьма_
+- 22:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 22:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:35 📻 _Позывной · Тьма_
+- 22:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 22:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:43 📻 _Позывной · Тьма_
+- 22:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:52 📻 _Позывной · Тьма_
+- 22:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:00 📻 _Позывной · Тьма_
+- 23:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:10 📻 _Позывной · Тьма_
+- 23:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:19 📻 _Позывной · Тьма_
+- 23:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:25 📻 _Позывной · Тьма_
+- 23:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:34 📻 _Позывной · Тьма_
+- 23:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:42 📻 _Позывной · Тьма_
+- 23:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:51 📻 _Позывной · Тьма_
+- 23:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 ## Среда
 
 **Полночная месса**
 
-- 00:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:07 📻 _Позывной · Тьма_
+- 00:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:15 📻 _Позывной · Тьма_
+- 00:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:24 📻 _Позывной · Тьма_
+- 00:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:33 📻 _Позывной · Тьма_
+- 00:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:40 📻 _Позывной · Тьма_
+- 00:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:47 📻 _Позывной · Тьма_
+- 00:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:56 📻 _Позывной · Тьма_
+- 00:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:03 📻 _Позывной · Тьма_
+- 01:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:12 📻 _Позывной · Тьма_
 - 01:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:21 📻 _Позывной · Тьма_
+- 01:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 01:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:30 📻 _Позывной · Тьма_
+- 01:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:39 📻 _Позывной · Тьма_
+- 01:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:47 📻 _Позывной · Тьма_
+- 01:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:57 📻 _Позывной · Тьма_
+- 01:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Стража тёмных рыцарей**
 
-- 02:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:05 📻 _Позывной · Тьма_
+- 02:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:12 📻 _Позывной · Тьма_
+- 02:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:21 📻 _Позывной · Тьма_
+- 02:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:31 📻 _Позывной · Тьма_
+- 02:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:38 📻 _Позывной · Тьма_
+- 02:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:46 📻 _Позывной · Тьма_
+- 02:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:54 📻 _Позывной · Тьма_
+- 02:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:02 📻 _Позывной · Тьма_
+- 03:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:09 📻 _Позывной · Тьма_
+- 03:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:16 📻 _Позывной · Тьма_
+- 03:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:23 📻 _Позывной · Тьма_
+- 03:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:32 📻 _Позывной · Тьма_
+- 03:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:42 📻 _Позывной · Тьма_
+- 03:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:50 📻 _Позывной · Тьма_
 - 03:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:58 📻 _Позывной · Тьма_
+- 03:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:08 📻 _Позывной · Тьма_
+- 04:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:17 📻 _Позывной · Тьма_
+- 04:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:25 📻 _Позывной · Тьма_
+- 04:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:33 📻 _Позывной · Тьма_
+- 04:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:39 📻 _Позывной · Тьма_
+- 04:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:47 📻 _Позывной · Тьма_
+- 04:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:56 📻 _Позывной · Тьма_
+- 04:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:04 📻 _Позывной · Тьма_
+- 05:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:11 📻 _Позывной · Тьма_
+- 05:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:18 📻 _Позывной · Тьма_
+- 05:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:25 📻 _Позывной · Тьма_
+- 05:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:35 📻 _Позывной · Тьма_
+- 05:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:43 📻 _Позывной · Тьма_
+- 05:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:52 📻 _Позывной · Тьма_
+- 05:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:59 📻 _Позывной · Тьма_
+- 05:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Утренний штурм**
 
-- 06:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 06:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:06 📻 _Позывной · Тьма_
+- 06:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:16 📻 _Позывной · Тьма_
 - 06:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 06:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:24 📻 _Позывной · Тьма_
+- 06:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:30 📻 _Позывной · Тьма_
+- 06:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:40 📻 _Позывной · Тьма_
+- 06:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:48 📻 _Позывной · Тьма_
+- 06:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 06:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:54 📻 _Позывной · Тьма_
+- 06:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:02 📻 _Позывной · Тьма_
+- 07:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:10 📻 _Позывной · Тьма_
+- 07:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:17 📻 _Позывной · Тьма_
+- 07:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:24 📻 _Позывной · Тьма_
+- 07:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 07:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 07:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 07:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:32 📻 _Позывной · Тьма_
+- 07:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:41 📻 _Позывной · Тьма_
+- 07:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:51 📻 _Позывной · Тьма_
+- 07:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:57 📻 _Позывной · Тьма_
+- 07:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:06 📻 _Позывной · Тьма_
+- 08:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:13 📻 _Позывной · Тьма_
+- 08:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:21 📻 _Позывной · Тьма_
+- 08:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:30 📻 _Позывной · Тьма_
+- 08:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:39 📻 _Позывной · Тьма_
+- 08:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:48 📻 _Позывной · Тьма_
+- 08:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 08:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:55 📻 _Позывной · Тьма_
+- 08:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 
 **Кузница**
 
-- 09:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:02 📻 _Позывной · Тьма_
+- 09:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 09:09 📻 _Позывной · Тьма_
+- 09:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:18 📻 _Позывной · Тьма_
+- 09:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 09:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 09:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:51 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 11:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:22 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 12:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:26 📻 _Позывной · Тьма_
+- 09:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:34 📻 _Позывной · Тьма_
+- 09:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:41 📻 _Позывной · Тьма_
+- 09:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:49 📻 _Позывной · Тьма_
+- 09:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:56 📻 _Позывной · Тьма_
+- 09:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:02 📻 _Позывной · Тьма_
+- 10:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:10 📻 _Позывной · Тьма_
+- 10:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:19 📻 _Позывной · Тьма_
+- 10:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 10:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:28 📻 _Позывной · Тьма_
+- 10:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:37 📻 _Позывной · Тьма_
+- 10:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:43 📻 _Позывной · Тьма_
+- 10:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:51 📻 _Позывной · Тьма_
+- 10:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:58 📻 _Позывной · Тьма_
+- 10:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:05 📻 _Позывной · Тьма_
+- 11:05 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:13 📻 _Позывной · Тьма_
+- 11:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:21 📻 _Позывной · Тьма_
+- 11:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:28 📻 _Позывной · Тьма_
+- 11:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:36 📻 _Позывной · Тьма_
+- 11:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:44 📻 _Позывной · Тьма_
+- 11:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:52 📻 _Позывной · Тьма_
+- 11:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:00 📻 _Позывной · Тьма_
+- 12:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:07 📻 _Позывной · Тьма_
+- 12:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:15 📻 _Позывной · Тьма_
+- 12:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:23 📻 _Позывной · Тьма_
+- 12:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:32 📻 _Позывной · Тьма_
+- 12:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:37 📻 _Позывной · Тьма_
+- 12:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:46 📻 _Позывной · Тьма_
+- 12:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:52 📻 _Позывной · Тьма_
+- 12:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:59 📻 _Позывной · Тьма_
+- 12:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Обеденный рифф**
 
-- 13:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:07 📻 _Позывной · Тьма_
+- 13:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:15 📻 _Позывной · Тьма_
+- 13:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:24 📻 _Позывной · Тьма_
+- 13:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:32 📻 _Позывной · Тьма_
+- 13:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:38 📻 _Позывной · Тьма_
+- 13:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:46 📻 _Позывной · Тьма_
+- 13:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:55 📻 _Позывной · Тьма_
 - 13:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Пауэр-драйв**
 
-- 14:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:03 📻 _Позывной · Тьма_
+- 14:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:13 📻 _Позывной · Тьма_
+- 14:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:20 📻 _Позывной · Тьма_
+- 14:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:29 📻 _Позывной · Тьма_
+- 14:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:36 📻 _Позывной · Тьма_
+- 14:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:43 📻 _Позывной · Тьма_
+- 14:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:51 📻 _Позывной · Тьма_
+- 14:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:57 📻 _Позывной · Тьма_
+- 14:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:06 📻 _Позывной · Тьма_
+- 15:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:10 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:14 📻 _Позывной · Тьма_
+- 15:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:20 📻 _Позывной · Тьма_
+- 15:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:28 📻 _Позывной · Тьма_
+- 15:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:36 📻 _Позывной · Тьма_
+- 15:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:44 📻 _Позывной · Тьма_
 - 15:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:52 📻 _Позывной · Тьма_
+- 15:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:00 📻 _Позывной · Тьма_
+- 16:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:08 📻 _Позывной · Тьма_
+- 16:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:17 📻 _Позывной · Тьма_
+- 16:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:24 📻 _Позывной · Тьма_
+- 16:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:33 📻 _Позывной · Тьма_
+- 16:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:39 📻 _Позывной · Тьма_
+- 16:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:47 📻 _Позывной · Тьма_
+- 16:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:53 📻 _Позывной · Тьма_
+- 16:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:03 📻 _Позывной · Тьма_
+- 17:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:11 📻 _Позывной · Тьма_
+- 17:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:17 📻 _Позывной · Тьма_
+- 17:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:25 📻 _Позывной · Тьма_
+- 17:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:32 📻 _Позывной · Тьма_
 - 17:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:40 📻 _Позывной · Тьма_
+- 17:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:48 📻 _Позывной · Тьма_
+- 17:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:54 📻 _Позывной · Тьма_
+- 17:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Эпическая сага**
 
-- 18:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:03 📻 _Позывной · Тьма_
+- 18:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:12 📻 _Позывной · Тьма_
+- 18:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:18 📻 _Позывной · Тьма_
 - 18:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:26 📻 _Позывной · Тьма_
+- 18:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 18:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:35 📻 _Позывной · Тьма_
+- 18:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:43 📻 _Позывной · Тьма_
 - 18:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 19:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 19:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:53 📻 _Позывной · Тьма_
+- 18:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:02 📻 _Позывной · Тьма_
+- 19:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:08 📻 _Позывной · Тьма_
+- 19:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:17 📻 _Позывной · Тьма_
+- 19:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:27 📻 _Позывной · Тьма_
+- 19:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:34 📻 _Позывной · Тьма_
+- 19:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:44 📻 _Позывной · Тьма_
+- 19:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:53 📻 _Позывной · Тьма_
+- 19:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:01 📻 _Позывной · Тьма_
+- 20:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:09 📻 _Позывной · Тьма_
+- 20:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:18 📻 _Позывной · Тьма_
+- 20:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:25 📻 _Позывной · Тьма_
+- 20:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:35 📻 _Позывной · Тьма_
+- 20:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:42 📻 _Позывной · Тьма_
+- 20:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:50 📻 _Позывной · Тьма_
+- 20:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:59 📻 _Позывной · Тьма_
+- 20:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 
 **Симфония ночи**
 
-- 21:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:06 📻 _Позывной · Тьма_
+- 21:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:16 📻 _Позывной · Тьма_
+- 21:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:24 📻 _Позывной · Тьма_
+- 21:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:30 📻 _Позывной · Тьма_
+- 21:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:39 📻 _Позывной · Тьма_
+- 21:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:47 📻 _Позывной · Тьма_
+- 21:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:54 📻 _Позывной · Тьма_
+- 21:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:02 📻 _Позывной · Тьма_
+- 22:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:11 📻 _Позывной · Тьма_
+- 22:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:18 📻 _Позывной · Тьма_
+- 22:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:27 📻 _Позывной · Тьма_
+- 22:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:35 📻 _Позывной · Тьма_
+- 22:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:41 📻 _Позывной · Тьма_
+- 22:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:51 📻 _Позывной · Тьма_
+- 22:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:01 📻 _Позывной · Тьма_
+- 23:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:08 📻 _Позывной · Тьма_
+- 23:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:18 📻 _Позывной · Тьма_
+- 23:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:26 📻 _Позывной · Тьма_
 - 23:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:33 📻 _Позывной · Тьма_
+- 23:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:39 📻 _Позывной · Тьма_
+- 23:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:49 📻 _Позывной · Тьма_
+- 23:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:57 📻 _Позывной · Тьма_
+- 23:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 ## Четверг
 
 **Полночная месса**
 
-- 00:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:05 📻 _Позывной · Тьма_
+- 00:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:14 📻 _Позывной · Тьма_
+- 00:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:23 📻 _Позывной · Тьма_
+- 00:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:31 📻 _Позывной · Тьма_
+- 00:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:38 📻 _Позывной · Тьма_
+- 00:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:47 📻 _Позывной · Тьма_
+- 00:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:54 📻 _Позывной · Тьма_
+- 00:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:03 📻 _Позывной · Тьма_
+- 01:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:10 📻 _Позывной · Тьма_
+- 01:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:18 📻 _Позывной · Тьма_
+- 01:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:26 📻 _Позывной · Тьма_
+- 01:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:35 📻 _Позывной · Тьма_
+- 01:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:44 📻 _Позывной · Тьма_
+- 01:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 01:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:52 📻 _Позывной · Тьма_
+- 01:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Стража тёмных рыцарей**
 
-- 02:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:01 📻 _Позывной · Тьма_
+- 02:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:08 📻 _Позывной · Тьма_
+- 02:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:17 📻 _Позывной · Тьма_
+- 02:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:26 📻 _Позывной · Тьма_
+- 02:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:34 📻 _Позывной · Тьма_
+- 02:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:41 📻 _Позывной · Тьма_
+- 02:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:49 📻 _Позывной · Тьма_
+- 02:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:58 📻 _Позывной · Тьма_
+- 02:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:07 📻 _Позывной · Тьма_
+- 03:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:15 📻 _Позывной · Тьма_
+- 03:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:24 📻 _Позывной · Тьма_
+- 03:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:32 📻 _Позывной · Тьма_
+- 03:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:41 📻 _Позывной · Тьма_
+- 03:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:49 📻 _Позывной · Тьма_
+- 03:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 03:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:43 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:56 📻 _Позывной · Тьма_
+- 03:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:05 📻 _Позывной · Тьма_
+- 04:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:11 📻 _Позывной · Тьма_
+- 04:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:20 📻 _Позывной · Тьма_
+- 04:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:29 📻 _Позывной · Тьма_
+- 04:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:35 📻 _Позывной · Тьма_
+- 04:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:43 📻 _Позывной · Тьма_
+- 04:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:53 📻 _Позывной · Тьма_
+- 04:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:00 📻 _Позывной · Тьма_
+- 05:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:10 📻 _Позывной · Тьма_
+- 05:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:16 📻 _Позывной · Тьма_
+- 05:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:24 📻 _Позывной · Тьма_
+- 05:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:34 📻 _Позывной · Тьма_
+- 05:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:43 📻 _Позывной · Тьма_
+- 05:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:50 📻 _Позывной · Тьма_
+- 05:51 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Утренний штурм**
 
-- 06:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:00 📻 _Позывной · Тьма_
+- 06:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:07 📻 _Позывной · Тьма_
+- 06:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 06:14 📻 _Позывной · Тьма_
+- 06:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:20 📻 _Позывной · Тьма_
+- 06:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:29 📻 _Позывной · Тьма_
 - 06:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:37 📻 _Позывной · Тьма_
+- 06:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:44 📻 _Позывной · Тьма_
+- 06:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:52 📻 _Позывной · Тьма_
 - 06:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 07:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:00 📻 _Позывной · Тьма_
+- 07:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:08 📻 _Позывной · Тьма_
+- 07:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:15 📻 _Позывной · Тьма_
+- 07:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:22 📻 _Позывной · Тьма_
+- 07:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:28 📻 _Позывной · Тьма_
+- 07:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:37 📻 _Позывной · Тьма_
+- 07:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:43 📻 _Позывной · Тьма_
+- 07:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:53 📻 _Позывной · Тьма_
+- 07:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:01 📻 _Позывной · Тьма_
+- 08:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:09 📻 _Позывной · Тьма_
+- 08:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 08:15 📻 _Позывной · Тьма_
+- 08:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:25 📻 _Позывной · Тьма_
+- 08:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:33 📻 _Позывной · Тьма_
+- 08:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:39 📻 _Позывной · Тьма_
+- 08:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:47 📻 _Позывной · Тьма_
+- 08:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:55 📻 _Позывной · Тьма_
+- 08:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Кузница**
 
-- 09:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:03 📻 _Позывной · Тьма_
+- 09:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:10 📻 _Позывной · Тьма_
+- 09:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:17 📻 _Позывной · Тьма_
+- 09:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 09:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:25 📻 _Позывной · Тьма_
 - 09:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 09:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:33 📻 _Позывной · Тьма_
 - 09:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 09:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:41 📻 _Позывной · Тьма_
+- 09:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:48 📻 _Позывной · Тьма_
+- 09:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:54 📻 _Позывной · Тьма_
+- 09:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:03 📻 _Позывной · Тьма_
+- 10:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:11 📻 _Позывной · Тьма_
+- 10:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 10:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:51 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 11:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:17 📻 _Позывной · Тьма_
+- 10:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:24 📻 _Позывной · Тьма_
+- 10:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:32 📻 _Позывной · Тьма_
+- 10:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 10:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:38 📻 _Позывной · Тьма_
+- 10:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:46 📻 _Позывной · Тьма_
+- 10:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:53 📻 _Позывной · Тьма_
+- 10:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:01 📻 _Позывной · Тьма_
+- 11:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:10 📻 _Позывной · Тьма_
+- 11:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:19 📻 _Позывной · Тьма_
+- 11:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:25 📻 _Позывной · Тьма_
+- 11:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:32 📻 _Позывной · Тьма_
+- 11:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 11:39 📻 _Позывной · Тьма_
+- 11:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:47 📻 _Позывной · Тьма_
+- 11:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:54 📻 _Позывной · Тьма_
+- 11:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:00 📻 _Позывной · Тьма_
+- 12:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:08 📻 _Позывной · Тьма_
+- 12:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:16 📻 _Позывной · Тьма_
+- 12:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:22 📻 _Позывной · Тьма_
+- 12:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:31 📻 _Позывной · Тьма_
+- 12:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:38 📻 _Позывной · Тьма_
+- 12:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:46 📻 _Позывной · Тьма_
+- 12:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 12:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:52 📻 _Позывной · Тьма_
+- 12:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:59 📻 _Позывной · Тьма_
+- 12:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Обеденный рифф**
 
-- 13:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 13:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:07 📻 _Позывной · Тьма_
+- 13:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:16 📻 _Позывной · Тьма_
+- 13:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:24 📻 _Позывной · Тьма_
+- 13:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:32 📻 _Позывной · Тьма_
+- 13:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:39 📻 _Позывной · Тьма_
 - 13:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 13:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 13:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:47 📻 _Позывной · Тьма_
+- 13:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:54 📻 _Позывной · Тьма_
+- 13:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Пауэр-драйв**
 
-- 14:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:02 📻 _Позывной · Тьма_
+- 14:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:10 📻 _Позывной · Тьма_
+- 14:10 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:18 📻 _Позывной · Тьма_
+- 14:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:24 📻 _Позывной · Тьма_
+- 14:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:33 📻 _Позывной · Тьма_
+- 14:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:39 📻 _Позывной · Тьма_
+- 14:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:47 📻 _Позывной · Тьма_
+- 14:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:53 📻 _Позывной · Тьма_
+- 14:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:02 📻 _Позывной · Тьма_
+- 15:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:11 📻 _Позывной · Тьма_
+- 15:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:20 📻 _Позывной · Тьма_
+- 15:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:28 📻 _Позывной · Тьма_
+- 15:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:36 📻 _Позывной · Тьма_
+- 15:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:44 📻 _Позывной · Тьма_
+- 15:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:51 📻 _Позывной · Тьма_
+- 15:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:01 📻 _Позывной · Тьма_
+- 16:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:09 📻 _Позывной · Тьма_
+- 16:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:16 📻 _Позывной · Тьма_
+- 16:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:23 📻 _Позывной · Тьма_
+- 16:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:30 📻 _Позывной · Тьма_
+- 16:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:38 📻 _Позывной · Тьма_
+- 16:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:48 📻 _Позывной · Тьма_
+- 16:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:56 📻 _Позывной · Тьма_
+- 16:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:04 📻 _Позывной · Тьма_
+- 17:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:11 📻 _Позывной · Тьма_
+- 17:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:19 📻 _Позывной · Тьма_
+- 17:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:27 📻 _Позывной · Тьма_
 - 17:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:35 📻 _Позывной · Тьма_
+- 17:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:43 📻 _Позывной · Тьма_
+- 17:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:52 📻 _Позывной · Тьма_
+- 17:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:58 📻 _Позывной · Тьма_
+- 17:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Эпическая сага**
 
-- 18:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 18:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 18:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 19:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:07 📻 _Позывной · Тьма_
+- 18:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:15 📻 _Позывной · Тьма_
+- 18:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:24 📻 _Позывной · Тьма_
+- 18:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:30 📻 _Позывной · Тьма_
+- 18:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:40 📻 _Позывной · Тьма_
+- 18:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:48 📻 _Позывной · Тьма_
+- 18:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:54 📻 _Позывной · Тьма_
+- 18:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:04 📻 _Позывной · Тьма_
+- 19:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:12 📻 _Позывной · Тьма_
+- 19:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 19:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 19:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:21 📻 _Позывной · Тьма_
+- 19:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:29 📻 _Позывной · Тьма_
+- 19:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:36 📻 _Позывной · Тьма_
+- 19:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 19:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:45 📻 _Позывной · Тьма_
+- 19:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:55 📻 _Позывной · Тьма_
+- 19:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:02 📻 _Позывной · Тьма_
+- 20:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:11 📻 _Позывной · Тьма_
+- 20:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 20:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:21 📻 _Позывной · Тьма_
+- 20:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:28 📻 _Позывной · Тьма_
+- 20:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:37 📻 _Позывной · Тьма_
+- 20:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:47 📻 _Позывной · Тьма_
+- 20:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:54 📻 _Позывной · Тьма_
+- 20:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Симфония ночи**
 
-- 21:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:02 📻 _Позывной · Тьма_
+- 21:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:12 📻 _Позывной · Тьма_
+- 21:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:18 📻 _Позывной · Тьма_
+- 21:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:28 📻 _Позывной · Тьма_
+- 21:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:34 📻 _Позывной · Тьма_
+- 21:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:43 📻 _Позывной · Тьма_
+- 21:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:52 📻 _Позывной · Тьма_
+- 21:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:58 📻 _Позывной · Тьма_
+- 21:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:07 📻 _Позывной · Тьма_
+- 22:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:17 📻 _Позывной · Тьма_
 - 22:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:25 📻 _Позывной · Тьма_
 - 22:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:34 📻 _Позывной · Тьма_
+- 22:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:42 📻 _Позывной · Тьма_
+- 22:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:51 📻 _Позывной · Тьма_
+- 22:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:58 📻 _Позывной · Тьма_
+- 22:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:07 📻 _Позывной · Тьма_
+- 23:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:15 📻 _Позывной · Тьма_
+- 23:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:23 📻 _Позывной · Тьма_
+- 23:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:30 📻 _Позывной · Тьма_
 - 23:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:40 📻 _Позывной · Тьма_
+- 23:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:46 📻 _Позывной · Тьма_
+- 23:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:56 📻 _Позывной · Тьма_
+- 23:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 
 ## Пятница
 
 **Полночная месса**
 
-- 00:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:07 📻 _Позывной · Тьма_
+- 00:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:17 📻 _Позывной · Тьма_
+- 00:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:24 📻 _Позывной · Тьма_
+- 00:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:34 📻 _Позывной · Тьма_
+- 00:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:43 📻 _Позывной · Тьма_
+- 00:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:51 📻 _Позывной · Тьма_
+- 00:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:01 📻 _Позывной · Тьма_
+- 01:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:08 📻 _Позывной · Тьма_
+- 01:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:17 📻 _Позывной · Тьма_
+- 01:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:25 📻 _Позывной · Тьма_
+- 01:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 01:32 📻 _Позывной · Тьма_
+- 01:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:41 📻 _Позывной · Тьма_
+- 01:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:48 📻 _Позывной · Тьма_
+- 01:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:56 📻 _Позывной · Тьма_
+- 01:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Стража тёмных рыцарей**
 
-- 02:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:05 📻 _Позывной · Тьма_
+- 02:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:13 📻 _Позывной · Тьма_
+- 02:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:22 📻 _Позывной · Тьма_
+- 02:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:31 📻 _Позывной · Тьма_
+- 02:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:38 📻 _Позывной · Тьма_
+- 02:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 02:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:45 📻 _Позывной · Тьма_
+- 02:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:52 📻 _Позывной · Тьма_
+- 02:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:00 📻 _Позывной · Тьма_
+- 03:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:06 📻 _Позывной · Тьма_
+- 03:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:16 📻 _Позывной · Тьма_
+- 03:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:24 📻 _Позывной · Тьма_
+- 03:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:33 📻 _Позывной · Тьма_
+- 03:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:40 📻 _Позывной · Тьма_
+- 03:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:48 📻 _Позывной · Тьма_
+- 03:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:56 📻 _Позывной · Тьма_
+- 03:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:02 📻 _Позывной · Тьма_
+- 04:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:12 📻 _Позывной · Тьма_
+- 04:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:20 📻 _Позывной · Тьма_
+- 04:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:27 📻 _Позывной · Тьма_
+- 04:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:34 📻 _Позывной · Тьма_
+- 04:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:43 📻 _Позывной · Тьма_
+- 04:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:53 📻 _Позывной · Тьма_
+- 04:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:00 📻 _Позывной · Тьма_
+- 05:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:10 📻 _Позывной · Тьма_
+- 05:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:19 📻 _Позывной · Тьма_
+- 05:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:27 📻 _Позывной · Тьма_
+- 05:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 05:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:35 📻 _Позывной · Тьма_
+- 05:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:44 📻 _Позывной · Тьма_
+- 05:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:52 📻 _Позывной · Тьма_
+- 05:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:59 📻 _Позывной · Тьма_
 
 **Утренний штурм**
 
 - 06:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 06:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 06:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 07:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 07:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 07:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:13 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:06 📻 _Позывной · Тьма_
+- 06:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:14 📻 _Позывной · Тьма_
+- 06:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:24 📻 _Позывной · Тьма_
+- 06:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:31 📻 _Позывной · Тьма_
+- 06:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:39 📻 _Позывной · Тьма_
+- 06:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:45 📻 _Позывной · Тьма_
+- 06:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:54 📻 _Позывной · Тьма_
+- 06:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:02 📻 _Позывной · Тьма_
+- 07:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 07:09 📻 _Позывной · Тьма_
+- 07:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:18 📻 _Позывной · Тьма_
+- 07:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:24 📻 _Позывной · Тьма_
+- 07:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:34 📻 _Позывной · Тьма_
+- 07:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:41 📻 _Позывной · Тьма_
+- 07:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:49 📻 _Позывной · Тьма_
+- 07:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:57 📻 _Позывной · Тьма_
+- 07:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:04 📻 _Позывной · Тьма_
+- 08:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:10 📻 _Позывной · Тьма_
+- 08:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:18 📻 _Позывной · Тьма_
+- 08:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:26 📻 _Позывной · Тьма_
+- 08:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 08:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:34 📻 _Позывной · Тьма_
+- 08:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:41 📻 _Позывной · Тьма_
+- 08:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:47 📻 _Позывной · Тьма_
+- 08:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:57 📻 _Позывной · Тьма_
+- 08:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 
 **Кузница**
 
-- 09:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:04 📻 _Позывной · Тьма_
 - 09:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 09:11 📻 _Позывной · Тьма_
+- 09:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:18 📻 _Позывной · Тьма_
+- 09:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 09:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:26 📻 _Позывной · Тьма_
+- 09:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:34 📻 _Позывной · Тьма_
 - 09:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:42 📻 _Позывной · Тьма_
 - 09:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 09:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:49 📻 _Позывной · Тьма_
 - 09:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 09:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:57 📻 _Позывной · Тьма_
+- 09:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 10:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:04 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:05 📻 _Позывной · Тьма_
+- 10:05 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:13 📻 _Позывной · Тьма_
+- 10:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:19 📻 _Позывной · Тьма_
+- 10:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:28 📻 _Позывной · Тьма_
+- 10:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:34 📻 _Позывной · Тьма_
+- 10:35 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:43 📻 _Позывной · Тьма_
+- 10:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 10:50 📻 _Позывной · Тьма_
+- 10:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:54 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:58 📻 _Позывной · Тьма_
+- 10:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:05 📻 _Позывной · Тьма_
+- 11:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:13 📻 _Позывной · Тьма_
+- 11:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:23 📻 _Позывной · Тьма_
+- 11:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:31 📻 _Позывной · Тьма_
+- 11:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:37 📻 _Позывной · Тьма_
+- 11:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:46 📻 _Позывной · Тьма_
+- 11:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:52 📻 _Позывной · Тьма_
+- 11:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:01 📻 _Позывной · Тьма_
+- 12:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:07 📻 _Позывной · Тьма_
+- 12:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 12:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:15 📻 _Позывной · Тьма_
+- 12:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:22 📻 _Позывной · Тьма_
+- 12:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:29 📻 _Позывной · Тьма_
+- 12:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:37 📻 _Позывной · Тьма_
+- 12:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 12:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:45 📻 _Позывной · Тьма_
+- 12:45 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:51 📻 _Позывной · Тьма_
+- 12:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 
 **Обеденный рифф**
 
-- 13:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:00 📻 _Позывной · Тьма_
+- 13:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:06 📻 _Позывной · Тьма_
+- 13:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:15 📻 _Позывной · Тьма_
+- 13:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:23 📻 _Позывной · Тьма_
+- 13:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:31 📻 _Позывной · Тьма_
+- 13:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:38 📻 _Позывной · Тьма_
+- 13:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:46 📻 _Позывной · Тьма_
+- 13:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:52 📻 _Позывной · Тьма_
+- 13:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Пауэр-драйв**
 
-- 14:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:05 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:04 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:01 📻 _Позывной · Тьма_
+- 14:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:07 📻 _Позывной · Тьма_
+- 14:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:14 📻 _Позывной · Тьма_
+- 14:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:22 📻 _Позывной · Тьма_
+- 14:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:28 📻 _Позывной · Тьма_
+- 14:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:36 📻 _Позывной · Тьма_
+- 14:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:44 📻 _Позывной · Тьма_
+- 14:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:53 📻 _Позывной · Тьма_
+- 14:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:02 📻 _Позывной · Тьма_
+- 15:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:10 📻 _Позывной · Тьма_
+- 15:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:16 📻 _Позывной · Тьма_
+- 15:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:24 📻 _Позывной · Тьма_
+- 15:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:30 📻 _Позывной · Тьма_
+- 15:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:38 📻 _Позывной · Тьма_
+- 15:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:46 📻 _Позывной · Тьма_
+- 15:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:54 📻 _Позывной · Тьма_
+- 15:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:01 📻 _Позывной · Тьма_
+- 16:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:10 📻 _Позывной · Тьма_
+- 16:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:19 📻 _Позывной · Тьма_
+- 16:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:25 📻 _Позывной · Тьма_
+- 16:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:32 📻 _Позывной · Тьма_
+- 16:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:39 📻 _Позывной · Тьма_
+- 16:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:47 📻 _Позывной · Тьма_
+- 16:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:57 📻 _Позывной · Тьма_
+- 16:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:05 📻 _Позывной · Тьма_
+- 17:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:11 📻 _Позывной · Тьма_
+- 17:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:20 📻 _Позывной · Тьма_
+- 17:20 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:26 📻 _Позывной · Тьма_
+- 17:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:34 📻 _Позывной · Тьма_
+- 17:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:41 📻 _Позывной · Тьма_
 - 17:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:49 📻 _Позывной · Тьма_
+- 17:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:53 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:56 📻 _Позывной · Тьма_
+- 17:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 
 **Эпическая сага**
 
-- 18:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 18:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 18:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 19:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:03 📻 _Позывной · Тьма_
+- 18:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:12 📻 _Позывной · Тьма_
+- 18:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:22 📻 _Позывной · Тьма_
+- 18:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:26 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:29 📻 _Позывной · Тьма_
+- 18:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:39 📻 _Позывной · Тьма_
+- 18:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 18:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:48 📻 _Позывной · Тьма_
+- 18:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:56 📻 _Позывной · Тьма_
+- 18:57 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:06 📻 _Позывной · Тьма_
+- 19:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:14 📻 _Позывной · Тьма_
+- 19:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:22 📻 _Позывной · Тьма_
 - 19:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:27 📻 _Позывной · Тьма_
 - 19:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 19:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 19:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:36 📻 _Позывной · Тьма_
+- 19:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 19:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:46 📻 _Позывной · Тьма_
+- 19:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:52 📻 _Позывной · Тьма_
+- 19:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:01 📻 _Позывной · Тьма_
+- 20:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 20:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:32 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:11 📻 _Позывной · Тьма_
+- 20:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 20:18 📻 _Позывной · Тьма_
+- 20:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:27 📻 _Позывной · Тьма_
+- 20:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:36 📻 _Позывной · Тьма_
+- 20:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:45 📻 _Позывной · Тьма_
+- 20:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:52 📻 _Позывной · Тьма_
+- 20:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Симфония ночи**
 
-- 21:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:02 📻 _Позывной · Тьма_
+- 21:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:09 📻 _Позывной · Тьма_
+- 21:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:19 📻 _Позывной · Тьма_
 - 21:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:43 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 22:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:56 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:26 📻 _Позывной · Тьма_
+- 21:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:34 📻 _Позывной · Тьма_
+- 21:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:42 📻 _Позывной · Тьма_
+- 21:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:49 📻 _Позывной · Тьма_
+- 21:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:57 📻 _Позывной · Тьма_
+- 21:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:05 📻 _Позывной · Тьма_
+- 22:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:13 📻 _Позывной · Тьма_
+- 22:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:23 📻 _Позывной · Тьма_
+- 22:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:28 📻 _Позывной · Тьма_
+- 22:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:36 📻 _Позывной · Тьма_
+- 22:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:45 📻 _Позывной · Тьма_
+- 22:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:52 📻 _Позывной · Тьма_
+- 22:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:02 📻 _Позывной · Тьма_
+- 23:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:10 📻 _Позывной · Тьма_
+- 23:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:17 📻 _Позывной · Тьма_
+- 23:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:26 📻 _Позывной · Тьма_
+- 23:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:34 📻 _Позывной · Тьма_
+- 23:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:41 📻 _Позывной · Тьма_
+- 23:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:50 📻 _Позывной · Тьма_
+- 23:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:56 📻 _Позывной · Тьма_
+- 23:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 ## Суббота
 
 **Полночная месса**
 
-- 00:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 00:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:07 📻 _Позывной · Тьма_
+- 00:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:16 📻 _Позывной · Тьма_
+- 00:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:22 📻 _Позывной · Тьма_
+- 00:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:31 📻 _Позывной · Тьма_
+- 00:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 00:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:40 📻 _Позывной · Тьма_
+- 00:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 00:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:48 📻 _Позывной · Тьма_
+- 00:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:55 📻 _Позывной · Тьма_
+- 00:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 00:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 01:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:04 📻 _Позывной · Тьма_
+- 01:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:08 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:12 📻 _Позывной · Тьма_
+- 01:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:20 📻 _Позывной · Тьма_
+- 01:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:29 📻 _Позывной · Тьма_
+- 01:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:35 📻 _Позывной · Тьма_
+- 01:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:44 📻 _Позывной · Тьма_
+- 01:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:52 📻 _Позывной · Тьма_
+- 01:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Стража тёмных рыцарей**
 
-- 02:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 02:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:01 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:00 📻 _Позывной · Тьма_
+- 02:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:07 📻 _Позывной · Тьма_
+- 02:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:14 📻 _Позывной · Тьма_
+- 02:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:23 📻 _Позывной · Тьма_
+- 02:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:29 📻 _Позывной · Тьма_
+- 02:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:38 📻 _Позывной · Тьма_
+- 02:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:46 📻 _Позывной · Тьма_
+- 02:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:52 📻 _Позывной · Тьма_
+- 02:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:01 📻 _Позывной · Тьма_
+- 03:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:09 📻 _Позывной · Тьма_
+- 03:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 03:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 03:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:17 📻 _Позывной · Тьма_
+- 03:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:26 📻 _Позывной · Тьма_
+- 03:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:36 📻 _Позывной · Тьма_
+- 03:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:40 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:43 📻 _Позывной · Тьма_
+- 03:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:52 📻 _Позывной · Тьма_
+- 03:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:59 📻 _Позывной · Тьма_
+- 04:00 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:09 📻 _Позывной · Тьма_
+- 04:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 04:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:17 📻 _Позывной · Тьма_
+- 04:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:24 📻 _Позывной · Тьма_
+- 04:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:31 📻 _Позывной · Тьма_
+- 04:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:41 📻 _Позывной · Тьма_
+- 04:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:47 📻 _Позывной · Тьма_
+- 04:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:56 📻 _Позывной · Тьма_
+- 04:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:02 📻 _Позывной · Тьма_
 - 05:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:12 📻 _Позывной · Тьма_
+- 05:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:19 📻 _Позывной · Тьма_
+- 05:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:26 📻 _Позывной · Тьма_
+- 05:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:36 📻 _Позывной · Тьма_
+- 05:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:43 📻 _Позывной · Тьма_
+- 05:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:51 📻 _Позывной · Тьма_
+- 05:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 05:58 📻 _Позывной · Тьма_
+- 05:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Утренний штурм**
 
-- 06:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:46 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:06 📻 _Позывной · Тьма_
+- 06:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:14 📻 _Позывной · Тьма_
+- 06:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 06:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:22 📻 _Позывной · Тьма_
+- 06:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:28 📻 _Позывной · Тьма_
+- 06:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:36 📻 _Позывной · Тьма_
+- 06:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:45 📻 _Позывной · Тьма_
+- 06:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 06:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:41 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:17 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:27 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:52 📻 _Позывной · Тьма_
+- 06:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:01 📻 _Позывной · Тьма_
+- 07:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:08 📻 _Позывной · Тьма_
+- 07:09 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:16 📻 _Позывной · Тьма_
+- 07:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 07:24 📻 _Позывной · Тьма_
+- 07:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:32 📻 _Позывной · Тьма_
+- 07:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:39 📻 _Позывной · Тьма_
+- 07:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:47 📻 _Позывной · Тьма_
+- 07:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:56 📻 _Позывной · Тьма_
+- 07:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:04 📻 _Позывной · Тьма_
+- 08:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:13 📻 _Позывной · Тьма_
+- 08:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:22 📻 _Позывной · Тьма_
+- 08:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:30 📻 _Позывной · Тьма_
+- 08:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:38 📻 _Позывной · Тьма_
+- 08:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:45 📻 _Позывной · Тьма_
+- 08:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:53 📻 _Позывной · Тьма_
+- 08:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Кузница**
 
-- 09:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:00 📻 _Позывной · Тьма_
+- 09:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:08 📻 _Позывной · Тьма_
+- 09:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:16 📻 _Позывной · Тьма_
+- 09:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 09:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:24 📻 _Позывной · Тьма_
+- 09:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 09:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:31 📻 _Позывной · Тьма_
 - 09:31 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 09:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:52 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:39 📻 _Позывной · Тьма_
+- 09:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:47 📻 _Позывной · Тьма_
+- 09:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 09:53 📻 _Позывной · Тьма_
+- 09:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:01 📻 _Позывной · Тьма_
 - 10:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:09 📻 _Позывной · Тьма_
 - 10:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:16 📻 _Позывной · Тьма_
+- 10:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:24 📻 _Позывной · Тьма_
+- 10:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:32 📻 _Позывной · Тьма_
+- 10:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:39 📻 _Позывной · Тьма_
+- 10:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:47 📻 _Позывной · Тьма_
+- 10:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 10:57 📻 _Позывной · Тьма_
+- 10:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:04 📻 _Позывной · Тьма_
+- 11:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 11:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:12 📻 _Позывной · Тьма_
+- 11:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 11:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:20 📻 _Позывной · Тьма_
 - 11:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 11:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:56 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:29 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:24 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:26 📻 _Позывной · Тьма_
+- 11:27 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:35 📻 _Позывной · Тьма_
+- 11:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:43 📻 _Позывной · Тьма_
+- 11:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:46 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:50 📻 _Позывной · Тьма_
+- 11:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:56 📻 _Позывной · Тьма_
+- 11:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 12:06 📻 _Позывной · Тьма_
+- 12:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:10 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:14 📻 _Позывной · Тьма_
+- 12:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:19 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 12:24 📻 _Позывной · Тьма_
+- 12:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:32 📻 _Позывной · Тьма_
+- 12:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:40 📻 _Позывной · Тьма_
+- 12:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:47 📻 _Позывной · Тьма_
+- 12:47 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:55 📻 _Позывной · Тьма_
+- 12:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Обеденный рифф**
 
-- 13:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:19 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:50 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:04 📻 _Позывной · Тьма_
+- 13:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 13:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:11 📻 _Позывной · Тьма_
+- 13:12 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:19 📻 _Позывной · Тьма_
+- 13:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:24 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:28 📻 _Позывной · Тьма_
+- 13:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:36 📻 _Позывной · Тьма_
+- 13:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:44 📻 _Позывной · Тьма_
+- 13:45 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:51 📻 _Позывной · Тьма_
+- 13:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:59 📻 _Позывной · Тьма_
+- 13:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 
 **Пауэр-драйв**
 
-- 14:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:05 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:05 📻 _Позывной · Тьма_
+- 14:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:15 📻 _Позывной · Тьма_
+- 14:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:21 📻 _Позывной · Тьма_
+- 14:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:29 📻 _Позывной · Тьма_
+- 14:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:35 📻 _Позывной · Тьма_
+- 14:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:45 📻 _Позывной · Тьма_
+- 14:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:53 📻 _Позывной · Тьма_
+- 14:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:59 📻 _Позывной · Тьма_
+- 14:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 15:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:12 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:16 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:30 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:07 📻 _Позывной · Тьма_
+- 15:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:14 📻 _Позывной · Тьма_
+- 15:14 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:21 📻 _Позывной · Тьма_
+- 15:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:28 📻 _Позывной · Тьма_
+- 15:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:37 📻 _Позывной · Тьма_
+- 15:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:44 📻 _Позывной · Тьма_
+- 15:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:52 📻 _Позывной · Тьма_
 - 15:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 15:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:59 📻 _Позывной · Тьма_
 - 15:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:03 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:16 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:20 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:06 📻 _Позывной · Тьма_
+- 16:06 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:14 📻 _Позывной · Тьма_
+- 16:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:22 📻 _Позывной · Тьма_
+- 16:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:29 📻 _Позывной · Тьма_
+- 16:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:37 📻 _Позывной · Тьма_
+- 16:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:41 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:45 📻 _Позывной · Тьма_
+- 16:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 16:51 📻 _Позывной · Тьма_
 - 16:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:59 📻 _Позывной · Тьма_
 - 16:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 17:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:06 📻 _Позывной · Тьма_
+- 17:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:15 📻 _Позывной · Тьма_
+- 17:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:21 📻 _Позывной · Тьма_
+- 17:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:27 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:29 📻 _Позывной · Тьма_
+- 17:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:37 📻 _Позывной · Тьма_
+- 17:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:46 📻 _Позывной · Тьма_
+- 17:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:50 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:52 📻 _Позывной · Тьма_
+- 17:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Эпическая сага**
 
-- 18:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:09 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 18:13 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:02 📻 _Позывной · Тьма_
+- 18:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:08 📻 _Позывной · Тьма_
+- 18:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:17 📻 _Позывной · Тьма_
+- 18:17 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:25 📻 _Позывной · Тьма_
 - 18:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 18:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:36 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:39 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:54 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:33 📻 _Позывной · Тьма_
+- 18:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:41 📻 _Позывной · Тьма_
+- 18:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:51 📻 _Позывной · Тьма_
+- 18:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:59 📻 _Позывной · Тьма_
+- 18:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:08 📻 _Позывной · Тьма_
+- 19:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:17 📻 _Позывной · Тьма_
+- 19:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 19:24 📻 _Позывной · Тьма_
+- 19:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:33 📻 _Позывной · Тьма_
+- 19:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:43 📻 _Позывной · Тьма_
+- 19:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 19:51 📻 _Позывной · Тьма_
+- 19:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 19:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:58 📻 _Позывной · Тьма_
+- 19:59 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:08 📻 _Позывной · Тьма_
+- 20:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
 - 20:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 20:18 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 20:30 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:15 📻 _Позывной · Тьма_
+- 20:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:23 📻 _Позывной · Тьма_
+- 20:24 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:32 📻 _Позывной · Тьма_
+- 20:33 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 20:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:40 📻 _Позывной · Тьма_
+- 20:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:50 📻 _Позывной · Тьма_
+- 20:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 20:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:59 📻 _Позывной · Тьма_
+- 20:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Симфония ночи**
 
-- 21:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:20 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:41 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:48 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:52 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:31 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:38 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:45 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:06 📻 _Позывной · Тьма_
+- 21:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:14 📻 _Позывной · Тьма_
+- 21:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:22 📻 _Позывной · Тьма_
+- 21:22 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 21:26 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:29 📻 _Позывной · Тьма_
+- 21:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 21:38 📻 _Позывной · Тьма_
+- 21:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:42 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:44 📻 _Позывной · Тьма_
+- 21:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:53 📻 _Позывной · Тьма_
+- 21:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:01 📻 _Позывной · Тьма_
+- 22:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:10 📻 _Позывной · Тьма_
+- 22:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:18 📻 _Позывной · Тьма_
+- 22:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:24 📻 _Позывной · Тьма_
+- 22:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:34 📻 _Позывной · Тьма_
+- 22:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:38 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:41 📻 _Позывной · Тьма_
+- 22:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:51 📻 _Позывной · Тьма_
+- 22:52 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:59 📻 _Позывной · Тьма_
+- 22:59 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:08 📻 _Позывной · Тьма_
+- 23:09 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:14 📻 _Позывной · Тьма_
+- 23:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:24 📻 _Позывной · Тьма_
+- 23:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 23:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:32 📻 _Позывной · Тьма_
+- 23:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:41 📻 _Позывной · Тьма_
+- 23:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:49 📻 _Позывной · Тьма_
+- 23:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:58 📻 _Позывной · Тьма_
+- 23:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 ## Воскресенье
 
@@ -2473,404 +3429,563 @@
 
 - 00:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 00:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:08 📻 _Позывной · Тьма_
 - 00:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 00:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 00:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 00:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 00:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 00:43 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 00:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 00:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:18 📻 _Позывной · Тьма_
+- 00:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:24 📻 _Позывной · Тьма_
+- 00:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:32 📻 _Позывной · Тьма_
+- 00:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 00:35 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 00:38 📻 _Позывной · Тьма_
+- 00:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 00:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 00:47 📻 _Позывной · Тьма_
+- 00:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 00:52 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 00:56 📻 _Позывной · Тьма_
 - 00:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 01:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 01:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 01:37 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 01:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 01:48 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 01:53 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 01:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:03 📻 _Позывной · Тьма_
+- 01:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 01:11 📻 _Позывной · Тьма_
+- 01:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 01:19 📻 _Позывной · Тьма_
+- 01:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:23 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:27 📻 _Позывной · Тьма_
+- 01:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:36 📻 _Позывной · Тьма_
+- 01:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 01:44 📻 _Позывной · Тьма_
+- 01:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 01:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 01:53 📻 _Позывной · Тьма_
+- 01:54 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 01:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 
 **Стража тёмных рыцарей**
 
-- 02:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:12 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:15 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 02:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 02:38 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:02 📻 _Позывной · Тьма_
+- 02:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 02:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:10 📻 _Позывной · Тьма_
+- 02:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:17 📻 _Позывной · Тьма_
+- 02:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:25 📻 _Позывной · Тьма_
+- 02:25 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 02:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 02:34 📻 _Позывной · Тьма_
+- 02:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 02:38 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:42 📻 _Позывной · Тьма_
 - 02:42 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 02:46 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 02:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 02:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 02:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 03:02 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:04 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:07 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:11 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:20 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 02:46 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 02:50 📻 _Позывной · Тьма_
+- 02:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 02:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:00 📻 _Позывной · Тьма_
+- 03:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:07 📻 _Позывной · Тьма_
+- 03:08 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 03:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:14 📻 _Позывной · Тьма_
+- 03:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:22 📻 _Позывной · Тьма_
 - 03:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 03:27 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:31 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 03:35 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 03:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 03:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 03:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 03:31 📻 _Позывной · Тьма_
+- 03:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 03:39 📻 _Позывной · Тьма_
+- 03:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 03:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 03:46 📻 _Позывной · Тьма_
+- 03:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 03:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:53 📻 _Позывной · Тьма_
 - 03:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 03:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 03:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:02 📻 _Позывной · Тьма_
+- 04:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 04:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:14 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 04:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 04:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 04:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 04:42 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 04:50 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 04:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 04:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 05:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:11 📻 _Позывной · Тьма_
+- 04:12 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:16 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:19 📻 _Позывной · Тьма_
+- 04:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 04:28 📻 _Позывной · Тьма_
+- 04:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 04:33 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 04:35 📻 _Позывной · Тьма_
+- 04:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 04:45 📻 _Позывной · Тьма_
+- 04:45 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 04:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 04:53 📻 _Позывной · Тьма_
+- 04:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 04:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:02 📻 _Позывной · Тьма_
+- 05:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 05:10 📻 _Позывной · Тьма_
+- 05:10 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 05:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 05:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 05:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 05:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 05:49 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 05:52 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 05:56 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:18 📻 _Позывной · Тьма_
+- 05:18 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 05:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:26 📻 _Позывной · Тьма_
+- 05:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:32 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:35 📻 _Позывной · Тьма_
+- 05:35 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 05:39 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:43 📻 _Позывной · Тьма_
+- 05:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 05:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 05:52 📻 _Позывной · Тьма_
+- 05:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 05:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 
 **Утренний штурм**
 
-- 06:01 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:11 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 06:19 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:34 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 06:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 06:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 06:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 06:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 06:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:01 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:24 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:00 📻 _Позывной · Тьма_
+- 06:01 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:07 📻 _Позывной · Тьма_
+- 06:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:15 📻 _Позывной · Тьма_
+- 06:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 06:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:22 📻 _Позывной · Тьма_
+- 06:22 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 06:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:31 📻 _Позывной · Тьма_
+- 06:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 06:40 📻 _Позывной · Тьма_
+- 06:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 06:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 06:47 📻 _Позывной · Тьма_
+- 06:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 06:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 06:55 📻 _Позывной · Тьма_
+- 06:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 06:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:01 📻 _Позывной · Тьма_
+- 07:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:06 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:10 📻 _Позывной · Тьма_
+- 07:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:18 📻 _Позывной · Тьма_
+- 07:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:24 📻 _Позывной · Тьма_
+- 07:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
 - 07:29 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 07:40 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 07:44 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 07:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 07:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 07:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 07:59 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:15 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 08:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 08:22 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:26 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:33 📻 _Позывной · Тьма_
+- 07:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 07:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:39 📻 _Позывной · Тьма_
+- 07:39 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 07:47 📻 _Позывной · Тьма_
+- 07:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 07:50 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 07:54 📻 _Позывной · Тьма_
+- 07:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 07:58 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:02 📻 _Позывной · Тьма_
+- 08:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:06 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 08:10 📻 _Позывной · Тьма_
+- 08:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:16 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:18 📻 _Позывной · Тьма_
+- 08:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:26 📻 _Позывной · Тьма_
+- 08:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 08:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 08:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 08:45 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 08:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 08:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 08:56 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 08:33 📻 _Позывной · Тьма_
+- 08:33 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 08:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:41 📻 _Позывной · Тьма_
+- 08:41 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 08:47 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 08:49 📻 _Позывной · Тьма_
+- 08:49 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 08:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 08:57 📻 _Позывной · Тьма_
+- 08:58 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 
 **Кузница**
 
-- 09:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:04 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:20 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:28 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:38 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 09:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 09:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 09:48 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 09:52 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 09:56 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:00 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:04 📻 _Позывной · Тьма_
+- 09:04 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:08 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:12 📻 _Позывной · Тьма_
+- 09:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 09:18 📻 _Позывной · Тьма_
+- 09:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:27 📻 _Позывной · Тьма_
+- 09:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 09:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:36 📻 _Позывной · Тьма_
+- 09:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 09:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 09:43 📻 _Позывной · Тьма_
+- 09:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 09:47 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 09:53 📻 _Позывной · Тьма_
+- 09:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 09:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:01 📻 _Позывной · Тьма_
+- 10:02 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 10:11 📻 _Позывной · Тьма_
 - 10:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:13 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 10:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 10:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:36 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 10:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 10:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 10:49 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 10:53 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 10:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:00 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:08 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 11:14 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:17 📻 _Позывной · Тьма_
+- 10:18 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:26 📻 _Позывной · Тьма_
+- 10:26 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 10:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:32 📻 _Позывной · Тьма_
+- 10:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:37 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 10:40 📻 _Позывной · Тьма_
+- 10:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:43 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:47 📻 _Позывной · Тьма_
+- 10:48 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 10:51 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 10:53 📻 _Позывной · Тьма_
+- 10:54 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 10:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:02 📻 _Позывной · Тьма_
+- 11:02 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:06 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:08 📻 _Позывной · Тьма_
+- 11:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 11:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 11:18 📻 _Позывной · Тьма_
 - 11:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:21 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:25 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:37 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 11:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 11:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 11:50 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 11:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 11:57 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:01 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 12:10 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 11:22 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:24 📻 _Позывной · Тьма_
+- 11:25 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:29 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 11:32 📻 _Позывной · Тьма_
+- 11:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:40 📻 _Позывной · Тьма_
+- 11:41 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 11:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 11:48 📻 _Позывной · Тьма_
+- 11:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 11:53 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 11:55 📻 _Позывной · Тьма_
+- 11:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 11:59 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 12:03 📻 _Позывной · Тьма_
+- 12:03 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:11 📻 _Позывной · Тьма_
+- 12:11 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 - 12:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:17 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 12:24 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:28 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:17 📻 _Позывной · Тьма_
+- 12:18 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 12:24 📻 _Позывной · Тьма_
+- 12:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 12:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:32 📻 _Позывной · Тьма_
 - 12:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 12:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:40 📻 _Позывной · Тьма_
 - 12:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 12:43 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 12:47 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 12:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 12:55 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 12:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:47 📻 _Позывной · Тьма_
+- 12:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 12:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 12:54 📻 _Позывной · Тьма_
+- 12:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 12:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 
 **Обеденный рифф**
 
-- 13:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:09 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:13 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:19 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:23 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:27 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 13:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 13:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 13:44 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 13:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 13:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 13:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 13:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:02 📻 _Позывной · Тьма_
+- 13:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:09 📻 _Позывной · Тьма_
+- 13:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:17 📻 _Позывной · Тьма_
+- 13:17 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:24 📻 _Позывной · Тьма_
+- 13:24 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:32 📻 _Позывной · Тьма_
+- 13:32 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 13:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:40 📻 _Позывной · Тьма_
+- 13:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:44 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 13:48 📻 _Позывной · Тьма_
+- 13:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 13:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 13:55 📻 _Позывной · Тьма_
+- 13:55 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 13:59 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
 
 **Пауэр-драйв**
 
-- 14:00 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:05 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:09 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 14:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:22 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:29 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 14:33 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:37 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 14:41 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:43 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 14:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 14:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 14:56 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 14:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:11 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:14 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 15:23 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:27 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 15:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:01 📻 _Позывной · Тьма_
+- 14:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:06 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:10 📻 _Позывной · Тьма_
+- 14:10 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 14:18 📻 _Позывной · Тьма_
+- 14:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:24 📻 _Позывной · Тьма_
+- 14:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 14:28 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:32 📻 _Позывной · Тьма_
+- 14:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 14:35 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 14:40 📻 _Позывной · Тьма_
+- 14:40 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:44 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 14:48 📻 _Позывной · Тьма_
+- 14:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 14:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 14:57 📻 _Позывной · Тьма_
+- 14:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:04 📻 _Позывной · Тьма_
+- 15:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:07 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:11 📻 _Позывной · Тьма_
+- 15:11 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 15:15 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:19 📻 _Позывной · Тьма_
+- 15:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:23 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 15:27 📻 _Позывной · Тьма_
+- 15:28 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 15:31 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:34 📻 _Позывной · Тьма_
+- 15:34 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
 - 15:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 15:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 15:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 15:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 15:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:03 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 16:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:42 📻 _Позывной · Тьма_
+- 15:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 15:48 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 15:50 📻 _Позывной · Тьма_
+- 15:50 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 15:53 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 15:58 📻 _Позывной · Тьма_
+- 15:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 16:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:05 📻 _Позывной · Тьма_
+- 16:05 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 16:11 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:14 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 16:21 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:25 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:29 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:34 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:36 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 16:40 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 16:44 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 16:50 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 16:55 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 16:58 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:02 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:14 📻 _Позывной · Тьма_
+- 16:15 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:23 📻 _Позывной · Тьма_
+- 16:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 16:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:30 📻 _Позывной · Тьма_
+- 16:30 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 16:35 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:39 📻 _Позывной · Тьма_
+- 16:39 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:43 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 16:48 📻 _Позывной · Тьма_
+- 16:49 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 16:53 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 16:56 📻 _Позывной · Тьма_
+- 16:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:04 📻 _Позывной · Тьма_
+- 17:05 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 - 17:08 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:21 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:26 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:29 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:32 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 17:36 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 17:41 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:45 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 17:49 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 17:51 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 17:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 17:58 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:12 📻 _Позывной · Тьма_
+- 17:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:16 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:20 📻 _Позывной · Тьма_
+- 17:20 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 17:29 📻 _Позывной · Тьма_
+- 17:30 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 17:36 📻 _Позывной · Тьма_
+- 17:36 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 17:40 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:42 📻 _Позывной · Тьма_
+- 17:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 17:46 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 17:50 📻 _Позывной · Тьма_
+- 17:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 17:54 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 17:56 📻 _Позывной · Тьма_
+- 17:57 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
 
 **Эпическая сага**
 
-- 18:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:07 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 18:10 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:16 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:19 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 18:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:26 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 18:33 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:42 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 18:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 18:51 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 18:54 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 18:57 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:03 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 19:05 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:00 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:06 📻 _Позывной · Тьма_
+- 18:06 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:09 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:12 📻 _Позывной · Тьма_
+- 18:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:17 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:21 📻 _Позывной · Тьма_
+- 18:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 18:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:30 📻 _Позывной · Тьма_
+- 18:30 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:34 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 18:38 📻 _Позывной · Тьма_
+- 18:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 18:46 📻 _Позывной · Тьма_
+- 18:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 18:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 18:55 📻 _Позывной · Тьма_
+- 18:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 18:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:02 📻 _Позывной · Тьма_
+- 19:03 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
 - 19:08 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 19:12 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:17 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:21 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:24 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:30 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:33 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:37 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:42 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 19:46 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 19:49 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 19:54 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 19:58 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:01 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:07 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:13 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:19 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 20:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:26 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:31 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 20:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 20:39 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:44 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 20:48 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:12 📻 _Позывной · Тьма_
+- 19:12 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:15 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:21 📻 _Позывной · Тьма_
+- 19:21 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 19:23 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:27 📻 _Позывной · Тьма_
+- 19:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:32 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 19:36 📻 _Позывной · Тьма_
+- 19:37 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:40 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:45 📻 _Позывной · Тьма_
+- 19:46 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 19:49 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 19:52 📻 _Позывной · Тьма_
+- 19:53 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 19:58 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:02 📻 _Позывной · Тьма_
+- 20:02 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:05 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 20:08 📻 _Позывной · Тьма_
+- 20:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:13 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:17 📻 _Позывной · Тьма_
+- 20:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:21 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 20:25 📻 _Позывной · Тьма_
+- 20:25 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:31 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:34 📻 _Позывной · Тьма_
+- 20:34 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 20:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 20:43 📻 _Позывной · Тьма_
+- 20:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 20:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:51 📻 _Позывной · Тьма_
 - 20:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 20:56 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 20:57 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 
 **Симфония ночи**
 
-- 21:00 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:03 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 21:07 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:09 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:14 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:18 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:22 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 21:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:28 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:31 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:36 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:40 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 21:44 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 21:47 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 21:51 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 21:57 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 21:59 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:03 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:06 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:11 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:15 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 22:18 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:21 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:26 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 22:30 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 22:34 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 22:39 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:43 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:00 📻 _Позывной · Тьма_
+- 21:00 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:04 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:09 📻 _Позывной · Тьма_
+- 21:10 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:17 📻 _Позывной · Тьма_
+- 21:17 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:23 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 21:25 📻 _Позывной · Тьма_
+- 21:25 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:28 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:34 📻 _Позывной · Тьма_
+- 21:34 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 21:38 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:42 📻 _Позывной · Тьма_
+- 21:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 21:47 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 21:51 📻 _Позывной · Тьма_
+- 21:51 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 21:55 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:00 📻 _Позывной · Тьма_
+- 22:01 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:04 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:08 📻 _Позывной · Тьма_
+- 22:08 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:13 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
+- 22:17 📻 _Позывной · Тьма_
+- 22:18 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 22:20 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:25 📻 _Позывной · Тьма_
+- 22:26 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:29 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:33 📻 _Позывной · Тьма_
+- 22:33 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 22:37 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 22:41 📻 _Позывной · Тьма_
+- 22:42 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
 - 22:45 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 22:50 📻 _Позывной · Тьма_
 - 22:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 22:55 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 22:58 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:02 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:07 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:10 ♪ Hambreador de almas — Fuerza turquesa · _Fader Metal_ (3:42)
-- 23:14 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:16 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:22 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:25 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:27 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:32 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:36 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
-- 23:39 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
-- 23:42 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
-- 23:47 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
-- 23:51 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
-- 23:55 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
-- 23:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 22:55 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 22:59 📻 _Позывной · Тьма_
+- 22:59 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:02 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)
+- 23:06 📻 _Позывной · Тьма_
+- 23:07 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:12 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:14 📻 _Позывной · Тьма_
+- 23:15 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:19 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:22 📻 _Позывной · Тьма_
+- 23:23 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:28 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:32 📻 _Позывной · Тьма_
+- 23:32 ♪ Generación TikTok — Fuerza turquesa · _Fader Metal_ (2:11)
+- 23:35 ♪ Сердце Утопии — Fuerza turquesa · _Fader Metal_ (3:10)
+- 23:38 📻 _Позывной · Тьма_
+- 23:38 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:43 ♪ La justicia — Fuerza turquesa · _Fader Metal_ (3:36)
+- 23:47 📻 _Позывной · Тьма_
+- 23:48 ♪ El guerrero en moto — Fuerza turquesa · _Fader Metal_ (3:59)
+- 23:52 ♪ Наша Утопия — Fuerza turquesa · _Fader Metal_ (5:12)
+- 23:57 📻 _Позывной · Тьма_
+- 23:57 ♪ Décadas infames — Fuerza turquesa · _Fader Metal_ (4:00)

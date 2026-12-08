@@ -14,7 +14,7 @@
     catch (e) { await new Promise(r => setTimeout(r, Math.min(30000, 2000 * 2 ** k))); }
   }
   // аудио лежит в этом же репозитории (audio/…): относительные пути — от страницы
-  for (const x of Object.values(G.library)) if (x.src) x.src = new URL(x.src, location.href).href;
+  for (const x of Object.values(G.library)) if (x.src) x.src = new URL(x.src, document.baseURI).href; // baseURI учитывает <base href> (страница metal/)
   const T = S.strings, DAY = 86400;
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

@@ -1,65 +1,89 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="asfalt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- все пути — от корня сайта: аудио, плеер и программа станции общие с Radio Fader II -->
 <base href="../">
 <title>Fader Metal</title>
-<meta name="description" content="Fader Metal — хэви, пауэр- и эпик-метал и симфонический рок Луиса Фадера круглые сутки, по фиксированной программе.">
+<meta name="description" content="Fader Metal — хэви, пауэр- и эпик-метал и симфонический рок группы Fuerza turquesa круглые сутки, по фиксированной программе.">
+<script>
+  // стиль выбирается до отрисовки, чтобы страница не мигала
+  try { const t = localStorage.getItem("fader-metal-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Metal+Mania&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Cormorant+SC:wght@600;700&family=Exo+2:ital,wght@0,400;0,600;1,800;1,900&family=Philosopher:ital,wght@0,400;0,700;1,700&family=Roboto+Condensed:wght@400;600;700&family=Ruslan+Display&family=Russo+One&display=swap">
 <link rel="stylesheet" href="player/style.css">
-<link rel="stylesheet" href="metal/metal.css">
+<link rel="stylesheet" href="metal/metal.css?v=temas1">
 </head>
 <body class="radio-metal" data-station="stations/metal/">
+<div class="fx" aria-hidden="true"><span></span><span></span><span></span></div>
 <main class="wrap">
-  <header>
-    <div class="logo"><span class="dot"></span><h1 id="name">Fader Metal</h1></div>
-    <p id="tagline">Хэви, пауэр- и эпик-метал и симфонический рок Луиса Фадера — круглые сутки</p>
+  <header class="top">
+    <div class="brand">
+      <div class="logo"><span class="dot"></span><h1 id="name">Fader Metal</h1></div>
+      <p id="tagline">Хэви, пауэр- и эпик-метал и симфонический рок — круглые сутки</p>
+    </div>
+    <nav class="themes" aria-label="Стиль страницы">
+      <span class="themes-label">Стиль</span>
+      <button type="button" data-set="asfalt"><i></i>Герой асфальта</button>
+      <button type="button" data-set="strato"><i></i>Стратосфера</button>
+      <button type="button" data-set="rozy"><i></i>Мечи и розы</button>
+      <button type="button" data-set="noch"><i></i>Ночное желание</button>
+      <button type="button" data-set="klyuch"><i></i>Седьмой ключ</button>
+    </nav>
   </header>
 
-  <div class="studio-layout">
+  <div class="stage">
     <figure class="metal-art">
       <img src="metal/motociclista.webp" width="783" height="1280"
            alt="Седой байкер в чёрной коже мчится на мотоцикле по пустыне, поднимая пыль."
            fetchpriority="high">
+      <figcaption>
+        <span class="band">Fuerza turquesa</span>
+        <span id="themeName" class="theme-name">Герой асфальта</span>
+      </figcaption>
     </figure>
+
     <div class="side">
-    <section class="onair">
-      <div class="live"><span class="pulse"></span> <span>В эфире</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
-      <h2 id="program">Разогреваем усилители…</h2>
-      <p id="programDesc" class="muted"></p>
-      <div class="now">
-        <div id="kind" class="kind"></div>
-        <div id="title" class="title"></div>
-        <div id="from" class="muted"></div>
-        <p id="desc" class="desc"></p>
-        <div class="progress"><div id="bar"></div></div>
-        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
-      </div>
-      <div class="controls">
-        <button id="play" class="play">▶ Врубить</button>
-        <input id="vol" type="range" min="0" max="1" step="0.01">
-      </div>
-      <ul class="genres" aria-label="Жанры">
-        <li>Хэви</li><li>Пауэр</li><li>Эпик</li><li>Симфонический рок</li>
-      </ul>
-    </section>
-    <section>
-      <h3 id="nextH">Далее</h3>
-      <ol id="next" class="next"></ol>
-    </section>
-    <section>
-      <h3 id="todayH">Программа на сегодня</h3>
-      <table id="today" class="grid"></table>
-    </section>
+      <section class="onair">
+        <div class="live"><span class="pulse"></span> <span>В эфире</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+        <h2 id="program">Разогреваем усилители…</h2>
+        <p id="programDesc" class="muted"></p>
+        <div class="now">
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div id="kind" class="kind"></div>
+          <div id="title" class="title"></div>
+          <div id="from" class="muted"></div>
+          <p id="desc" class="desc"></p>
+          <div class="progress"><div id="bar"></div></div>
+          <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+        </div>
+        <div class="controls">
+          <button id="play" class="play">▶ Врубить</button>
+          <input id="vol" type="range" min="0" max="1" step="0.01">
+        </div>
+        <ul class="genres" aria-label="Жанры">
+          <li>Хэви</li><li>Пауэр</li><li>Эпик</li><li>Симфонический рок</li>
+        </ul>
+      </section>
+
+      <section class="nextbox">
+        <h3 id="nextH">Далее</h3>
+        <ol id="next" class="next"></ol>
+      </section>
     </div>
   </div>
+
+  <section class="todaybox">
+    <h3 id="todayH">Программа на сегодня</h3>
+    <table id="today" class="grid"></table>
+  </section>
 
   <footer class="sister"><a href="./">← Radio Fader II</a></footer>
 </main>
 <script src="player/player.js?v=20261208c"></script>
+<script src="metal/themes.js?v=temas1"></script>
 </body>
 </html>

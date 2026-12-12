@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Cormorant+SC:wght@600;700&family=Exo+2:ital,wght@0,400;0,600;1,800;1,900&family=Philosopher:ital,wght@0,400;0,700;1,700&family=Roboto+Condensed:wght@400;600;700&family=Ruslan+Display&family=Russo+One&display=swap">
 <link rel="stylesheet" href="player/style.css">
-<link rel="stylesheet" href="metal/metal.css?v=temas1">
+<link rel="stylesheet" href="metal/metal.css?v=slides1">
 </head>
 <body class="radio-metal" data-station="stations/metal/">
 <div class="fx" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -49,9 +49,15 @@
 
   <div class="stage">
     <figure class="metal-art">
-      <img src="metal/motociclista.webp" width="783" height="1280"
+      <img class="slide is-on" src="metal/motociclista.webp" width="783" height="1280"
            alt="Седой байкер в чёрной коже мчится на мотоцикле по пустыне, поднимая пыль."
            fetchpriority="high">
+      <img class="slide" src="metal/portada.webp" width="1254" height="1254" loading="lazy"
+           alt="Обложка Fader Metal: бородатый воин с мечом на мотоцикле Utopia Technology мчится по выжженной пустыне; позади дракон, замок и атомная станция, у костра скауты-зомби уткнулись в телефоны.">
+      <img class="slide" src="metal/portada2.webp" width="1254" height="1254" loading="lazy"
+           alt="Обложка Fader Metal: седой байкер в тёмных очках поднимает меч в молниях на мотоцикле Utopia Technology; за ним огненный дракон, замок с водопадами и скауты-зомби с телефонами у костра.">
+      <img class="slide" src="metal/portada3.webp" width="1254" height="1254" loading="lazy"
+           alt="Обложка Fader Metal: байкер с поднятым мечом и красным плащом мчится на мотоцикле Utopia Technology к замку «Утопия»; в небе огненный дракон, у костра зомби уткнулись в телефоны.">
       <figcaption>
         <span class="band">Fuerza turquesa</span>
         <span id="themeName" class="theme-name">Герой асфальта</span>
@@ -97,6 +103,7 @@
 </main>
 <script src="player/player.js?v=20261208d"></script>
 <script src="metal/themes.js?v=temas1"></script>
+<script src="metal/slides.js?v=slides1"></script>
 <script src="metal/install.js?v=app1"></script>
 </body>
 </html>

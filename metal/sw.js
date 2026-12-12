@@ -3,9 +3,9 @@
  * Программа (schedule.json, station.json) — всегда сначала из сети, чтобы эфир был свежим.
  * MP3 не кэшируются: эфир идёт из сети, как у настоящего радио.
  */
-const CACHE = "fader-metal-v1";
+const CACHE = "fader-metal-v2";
 const SHELL = [
-  "./", "metal.css?v=temas1", "themes.js?v=temas1", "install.js?v=app1", "motociclista.webp",
+  "./", "metal.css?v=slides1", "themes.js?v=temas1", "install.js?v=app1", "slides.js?v=slides1", "motociclista.webp", "portada.webp", "portada2.webp", "portada3.webp",
   "icons/icon-192.png", "../player/style.css", "../player/player.js?v=20261208d", "../player/listeners.js",
 ];
 

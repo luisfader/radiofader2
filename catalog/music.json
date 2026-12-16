@@ -1332,6 +1332,42 @@
    "mood": "A",
    "duration": 152,
    "src": "audio/music/las-tres-marias.mp3"
+  },
+  {
+   "id": "ru-new-nezhnye-chuvstva",
+   "title": "Нежные чувства",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 172,
+   "src": "audio/music/nezhnye-chuvstva.mp3"
+  },
+  {
+   "id": "ru-new-vzryvnaya-lyubov",
+   "title": "Взрывная любовь",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 166,
+   "src": "audio/music/vzryvnaya-lyubov.mp3"
   }
  ]
 }

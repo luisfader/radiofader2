@@ -1314,6 +1314,24 @@
    "mood": "L",
    "duration": 149,
    "src": "audio/music/severnaya-05-statuya-plachet.mp3"
+  },
+  {
+   "id": "es-new-las-tres-marias",
+   "title": "Три Марии",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 152,
+   "src": "audio/music/las-tres-marias.mp3"
   }
  ]
 }

@@ -1,5 +1,6 @@
 {
  "id": "fader2",
+ "studio": true,
  "lang": "ru",
  "timezone": "Europe/Moscow",
  "seed": 2026,

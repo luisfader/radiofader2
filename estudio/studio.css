@@ -1,0 +1,28 @@
+:root{color-scheme:dark;--bg:#0c1719;--card:#142427;--ink:#fbf3e4;--muted:#c3cdc6;--gold:#ebbd79;--mint:#a4ddd2;--line:#39504e;--red:#b3202c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:520px;margin:0 auto;padding:20px 16px 40px}
+h1{margin:0 0 18px;font:500 40px/1 Georgia,serif;letter-spacing:-.02em}
+fieldset{margin:0 0 22px;padding:0;border:0;min-width:0}
+legend,form label{padding:0;margin-bottom:8px;color:var(--muted)}
+#stations label{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 4px;border-bottom:1px solid var(--line)}
+#stations label span{flex:1}
+#stations small{color:var(--muted);font-size:14px}
+#stations label:has(:disabled){opacity:.55}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;margin:0;flex:none;accent-color:var(--gold)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair label{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 12px;border:1px solid var(--line);border-radius:12px}
+.pair label:has(:checked){border-color:var(--gold);background:var(--card)}
+.air{text-align:center}
+.meter{height:10px;border-radius:5px;background:var(--card);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--mint);transform:scaleX(0);transform-origin:left}
+#air{width:100%;min-height:112px;margin:16px 0 12px;border:2px solid var(--gold);border-radius:20px;background:transparent;color:var(--gold);font-family:inherit;font-size:30px;line-height:1.1;font-weight:700;cursor:pointer}
+#air[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#air:disabled{opacity:.5}
+#status{min-height:3em;margin:0 0 12px}
+#status.bad,#loginMsg{color:#ffb4a8}
+.plain{min-height:48px;padding:10px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+form label{display:block}
+#pass{width:100%;min-height:52px;margin-bottom:12px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+:is(button,input):focus-visible{outline:3px solid var(--mint);outline-offset:3px}

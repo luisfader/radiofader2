@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c1719">
+<title>Estudio · Radio Fader</title>
+<link rel="stylesheet" href="studio.css?v=20261224aire">
+</head>
+<body>
+<main>
+  <h1>Estudio</h1>
+
+  <form id="login" hidden>
+    <label for="pass">Clave del estudio</label>
+    <input id="pass" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required>
+    <button class="plain">Entrar</button>
+    <p id="loginMsg" role="alert"></p>
+  </form>
+
+  <div id="desk" hidden>
+    <fieldset id="stations">
+      <legend>¿En qué radio salís?</legend>
+    </fieldset>
+
+    <fieldset>
+      <legend>Mientras hablás, la música</legend>
+      <div class="pair">
+        <label><input type="radio" name="bed" value="0" checked> <span>Se corta</span></label>
+        <label><input type="radio" name="bed" value="1"> <span>Queda de fondo</span></label>
+      </div>
+    </fieldset>
+
+    <section class="air">
+      <div class="meter" aria-hidden="true"><i id="level"></i></div>
+      <button id="air" type="button" aria-pressed="false">Al aire</button>
+      <p id="status" role="status"></p>
+      <button id="test" type="button" class="plain">Probar micrófono</button>
+    </section>
+  </div>
+</main>
+<script src="../player/live.js?v=20261224aire"></script>
+<script src="studio.js?v=20261224aire"></script>
+</body>
+</html>

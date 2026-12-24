@@ -50,6 +50,7 @@
     if (s.note) { const m = document.createElement("small"); m.textContent = s.note; n.append(m); }
     c.dataset.count = s.id;
     c.textContent = s.ready ? "" : "falta conectarla";
+    i.checked = s.ready && STATIONS.filter(x => x.ready).length === 1; // si hay una sola, ya queda elegida
     l.append(i, n, c);
     $("#stations").append(l);
   }
@@ -63,8 +64,8 @@
   }
 
   // ---------- conexión ----------
-  let client = null;
-  const READY = "Conectado. Elegí la radio y tocá «Al aire».";
+  let client = null, wasUp = false;
+  const READY = "Conectado. Tocá «Al aire» cuando quieras hablar.";
   // qué pasa mientras no estamos al aire: el texto debajo del botón nunca queda vacío
   function idle() {
     if (onAir || testing) return;
@@ -75,36 +76,48 @@
     setTimeout(() => {
       if (!onAir && !client?.connected) say("No hay conexión con el servicio de audio. Sigo intentando; probá con otra red, por ejemplo datos en vez de wifi.", true);
     }, 12000);
-    try { client = await RF.connect({ clientId: "rfs-" + Math.random().toString(36).slice(2, 14) }); }
-    catch { say("No se pudo cargar la conexión. Revisá internet; reintento en unos segundos.", true); setTimeout(dial, 5000); return; }
-    client.on("connect", () => {
-      client.subscribe("radiofader/v1/+/listeners/+", { qos: 0 });
-      client.subscribe(STATIONS.map(s => RF.topicOf(s.id)), { qos: 0 }); // nos escuchamos para confirmar que la voz sale
-      counts();
-      idle();
-    });
-    client.on("close", counts);
-    client.on("message", (topic, buf) => {
-      const [, , id, kind, who] = topic.split("/");
-      if (kind === "live") { heard(topic, id, buf); return; }
-      const m = listeners.get(id) || listeners.set(id, new Map()).get(id);
-      let t = 0;
-      try { t = +JSON.parse(buf.toString() || "null")?.t || 0; } catch { }
-      if (t && Date.now() - t < 150e3) m.set(who, Date.now()); else m.delete(who);
-      counts();
-    });
+    try {
+      client = await RF.connect({
+        prefix: "rfs-",
+        // también nos escuchamos a nosotros, para confirmar que la voz sale
+        topics: ["radiofader/v1/+/listeners/+", "radiofader/v1/+/heard/+", ...STATIONS.map(s => RF.topicOf(s.id))],
+        onChange: () => {
+          counts();
+          const up = !!client?.connected;
+          if (up !== wasUp) { wasUp = up; idle(); }
+        },
+        onMessage,
+      });
+    } catch { say("No se pudo cargar la conexión. Revisá internet; reintento en unos segundos.", true); setTimeout(dial, 5000); }
+  }
+  function onMessage(topic, buf) {
+    const [, , id, kind, who] = topic.split("/");
+    if (kind === "live") { heard(topic, id, buf); return; }
+    if (kind === "heard") {
+      try {
+        const a = JSON.parse(buf.toString());
+        if (onAir && a.s === session && targets.includes(id)) acks.set(who, { at: Date.now(), ok: !!a.ok });
+      } catch { }
+      return;
+    }
+    const m = listeners.get(id) || listeners.set(id, new Map()).get(id);
+    let t = 0;
+    try { t = +JSON.parse(buf.toString() || "null")?.t || 0; } catch { }
+    if (t && Date.now() - t < 150e3) m.set(who, Date.now()); else m.delete(who);
+    counts();
   }
   setInterval(counts, 15e3);
 
-  const back = new Map(); // estación -> { at, delay } del último paquete nuestro que volvió
+  const acks = new Map(); // oyente -> { at, ok }: quién confirmó que recibe la voz
+  const back = new Map(); // estación -> { at, delay, seq } del último paquete nuestro que volvió
   async function heard(topic, id, buf) {
     if (!onAir) return;
     const p = await RF.open(topic, new Uint8Array(buf)).catch(() => null);
-    if (p && p.session === session && !p.end) back.set(id, { at: Date.now(), delay: Date.now() - p.t });
+    if (p && p.session === session && !p.end && !(back.get(id)?.seq >= p.seq)) back.set(id, { at: Date.now(), delay: Date.now() - p.t, seq: p.seq });
   }
 
   // ---------- micrófono ----------
-  let mic = null, peak = 0;
+  let mic = null, peak = 0, loudAt = 0; // loudAt: última vez que entró algún sonido
   async function openMic() {
     if (mic) { await mic.ctx.resume(); return; }
     const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 } });
@@ -122,7 +135,7 @@
     const ratio = ctx.sampleRate / RF.RATE;
     let pos = 0, last = 0, out = new Float32Array(CHUNK), n = 0;
     tap.port.onmessage = ({ data }) => {
-      for (const x of data) { const a = Math.abs(x); if (a > peak) peak = a; }
+      for (const x of data) { const a = Math.abs(x); if (a > peak) peak = a; if (a > 0.002) loudAt = Date.now(); }
       // remuestreo lineal a 24 kHz; pos = -1 es la última muestra del bloque anterior
       for (; pos < data.length - 1; pos += ratio) {
         const k = Math.floor(pos), f = pos - k, a = k < 0 ? last : data[k];
@@ -192,9 +205,16 @@
     const t = Math.floor((Date.now() - since) / 1000), time = Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0");
     $("#air").textContent = "Cortar · " + time;
     const missing = targets.filter(id => Date.now() - (back.get(id)?.at || 0) > 3000);
-    if (!missing.length) {
+    if (Date.now() - loudAt > 6000) {
+      say("No me llega sonido del micrófono. Fijate que ninguna otra app lo esté usando y que no esté tapado; si sigue igual, cortá y volvé a salir.", true);
+    } else if (!missing.length) {
       const delay = Math.max(...targets.map(id => back.get(id).delay)) / 1000 + 1.25; // + paquete y reserva del oyente
-      say(`Estás saliendo en ${names(targets)}. Te oyen con unos ${delay.toFixed(1).replace(".", ",")} s de retraso.`);
+      const now = Date.now(), fresh = [...acks.values()].filter(a => now - a.at < 10000), hear = fresh.filter(a => a.ok).length;
+      const where = `Estás saliendo en ${names(targets)}.`;
+      if (hear) say(`${where} ${hear === 1 ? "Te oye 1 oyente" : `Te oyen ${hear} oyentes`}, con unos ${delay.toFixed(1).replace(".", ",")} s de retraso.`);
+      else if (t < 8) say(where);
+      else if (fresh.length) say(`${where} Tu voz llega al oyente, pero su navegador no la deja sonar: que toque pausa y otra vez ▶.`, true);
+      else say(`${where} Pero ningún oyente confirma que la recibe: en el otro teléfono, recargá la radio y tocá ▶.`, true);
     } else if (t < 4) say("Saliendo…");
     else say(`Tu voz no está llegando a ${names(missing)}. Revisá internet; si vuelve, seguís al aire.`, true);
   }
@@ -206,7 +226,7 @@
     targets = chosen();
     bed = $("[name=bed]:checked").value === "1";
     session = since = Date.now(); seq = 0; adpcm.p = adpcm.i = 0;
-    back.clear();
+    back.clear(); acks.clear(); loudAt = Date.now();
     onAir = true;
     $("#air").setAttribute("aria-pressed", "true");
     $("#test").hidden = true;
@@ -248,7 +268,7 @@
       await openMic();
       testing = true;
       $("#test").textContent = "Terminar la prueba";
-      say("Hablá: la barra tiene que moverse. Nadie te escucha todavía.");
+      say("Hablá: la barra tiene que moverse. Es solo una prueba, nadie te oye. Para salir, tocá «Al aire».");
     } catch { closeMic(); say("No pude usar el micrófono. Permitilo en los ajustes del navegador para esta página.", true); }
     busy = false;
   });

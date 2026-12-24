@@ -1,6 +1,7 @@
 /* Radio Fader — «al aire»: la voz del estudio (estudio/) interrumpe la programación.
- * La voz viaja en paquetes de 0,25 s por el mismo broker MQTT que cuenta los oyentes,
- * en radiofader/v1/<estación>/live. El broker es público, así que cada paquete va firmado:
+ * La voz viaja en paquetes de 0,25 s por dos brokers MQTT públicos a la vez (HiveMQ, el que
+ * cuenta los oyentes, y EMQX), en radiofader/v1/<estación>/live. HiveMQ a veces rechaza conexiones
+ * por exceso de carga: por eso son dos. Como son públicos, cada paquete va firmado:
  * el reproductor solo acepta los firmados con la clave del estudio (PUBLIC_KEY).
  * Mientras hay voz, la música baja o se corta; el tema sigue corriendo callado, así que
  * al terminar la radio vuelve al punto exacto de la programación.
@@ -9,7 +10,9 @@
  *   · número (u32) · hora de envío (f64) · estado ADPCM (i16, u8) · 0 · ADPCM de 4 bits, 24 kHz · firma (64)
  */
 (function () {
-  const BROKER = new URLSearchParams(location.search).get("presence") || "wss://broker.hivemq.com:8884/mqtt";
+  const QUERY = new URLSearchParams(location.search);
+  const BROKERS = QUERY.get("presence")?.split(",") || ["wss://broker.hivemq.com:8884/mqtt", "wss://broker.emqx.io:8084/mqtt"];
+  const TESTING = QUERY.has("prueba"); // ?prueba: la radio muestra siempre cómo está su conexión con el estudio
   const LIB = new URL("mqtt.min.js?v=5.17.0", document.currentScript.src).href; // mqtt@5.17.0 (MIT), copia propia: no depende de otro sitio
   const PUBLIC_KEY = {"kty":"EC","crv":"P-256","x":"T4R9KQNiqJe5caFJVXWmgT7LBkxz-JB44hDFTLYhmdQ","y":"k1Op648QobXo0HXH4wPwsHpmmYXsO3yfX93eLdllhsw"};
   const RATE = 24000, HEAD = 28, SIGN = 64;
@@ -61,16 +64,34 @@
     return { end: !!(body[3] & 1), bed: !!(body[3] & 2), session: v.getFloat64(4), seq: v.getUint32(12), t, pcm };
   }
 
-  function connect(options) {
-    return new Promise((ok, bad) => {
-      const go = () => ok(window.mqtt.connect(BROKER, { keepalive: 30, clean: true, reconnectPeriod: 3000, queueQoSZero: false, ...options }));
-      if (window.mqtt) return go();
-      const s = document.createElement("script");
-      s.src = LIB;
-      s.onload = go;
-      s.onerror = () => { s.remove(); bad(new Error("mqtt")); };
-      document.head.appendChild(s);
+  let library = null;
+  const load = () => library || (library = new Promise((ok, bad) => {
+    if (window.mqtt) return ok();
+    const s = document.createElement("script");
+    s.src = LIB;
+    s.onload = () => ok();
+    s.onerror = () => { s.remove(); library = null; bad(new Error("mqtt")); };
+    document.head.appendChild(s);
+  }));
+  // Conexión a todos los brokers a la vez: con que funcione uno, alcanza.
+  // Los paquetes repetidos se descartan por su número.
+  async function connect({ prefix, topics, onMessage, onChange = () => { } }) {
+    await load();
+    const clients = BROKERS.map(url => {
+      const c = window.mqtt.connect(url, { clientId: prefix + Math.random().toString(36).slice(2, 14), keepalive: 30, clean: true, reconnectPeriod: 3000, connectTimeout: 10000, queueQoSZero: false });
+      c.on("connect", () => { c.subscribe(topics, { qos: 0 }); onChange(); });
+      c.on("close", () => onChange());
+      c.on("error", () => { }); // mqtt.js reintenta solo
+      c.on("message", (topic, buf) => onMessage(topic, buf));
+      return c;
     });
+    const up = () => clients.filter(c => c.connected);
+    return {
+      get connected() { return up().length; },
+      total: clients.length,
+      publish(topic, data, options) { for (const c of up()) c.publish(topic, data, options); },
+      end() { for (const c of clients) c.end(true); },
+    };
   }
 
   // setDuck(nivel): 1 = música normal, 0 = cortada
@@ -81,6 +102,15 @@
     let lost = null, back = null, fade = null, level = 1, target = 1, chain = Promise.resolve();
     const sources = new Set();
 
+    // le avisamos al estudio que este oyente recibe la voz (o que el navegador no la deja sonar)
+    const me = Math.random().toString(36).slice(2, 12);
+    let told = 0, toldOk = null;
+    function tell(s, ok) {
+      if (ok === toldOk && Date.now() - told < 4000) return;
+      told = Date.now(); toldOk = ok;
+      if (client) client.publish(`radiofader/v1/${station}/heard/${me}`, JSON.stringify({ s, ok }), { qos: 0 });
+    }
+
     const badge = document.createElement("div");
     badge.className = "rf-live";
     badge.hidden = true;
@@ -88,6 +118,19 @@
     badge.style.cssText = "margin:10px 0 0;padding:10px 14px;border-radius:12px;background:#b3202c;color:#fff;font-weight:700";
     const at = document.querySelector(".live");
     if (at) at.after(badge);
+
+    let problem = "";
+    const check = document.createElement("div");
+    if (TESTING) {
+      check.style.cssText = "margin:10px 0 0;padding:10px 14px;border:1px dashed currentColor;border-radius:12px;font-size:15px";
+      if (at) badge.after(check);
+      setInterval(() => {
+        const n = client ? client.connected : 0;
+        check.textContent = "Prueba del estudio: " + (!playing ? "tocá ▶ para empezar."
+          : !n ? "sin conexión con el estudio todavía. Si sigue así, cambiá de wifi a datos."
+          : `conectada (${n} de ${client.total}). ` + (live ? "Recibiendo tu voz." : problem || "Esperando tu voz."));
+      }, 500);
+    }
 
     function fadeTo(to) {
       if (to === target) return;
@@ -110,7 +153,6 @@
       badge.hidden = true;
       badge.textContent = "";
       fadeTo(1);
-      if (ctx) ctx.suspend().catch(() => { });
     }
 
     function take(p) {
@@ -124,9 +166,11 @@
         return;
       }
       // si el teléfono todavía no nos deja sonar, no cortamos la música
-      if (!ctx || ctx.state !== "running") { if (ctx) ctx.resume().catch(() => { }); return; }
+      if (!ctx || ctx.state !== "running") { if (ctx) ctx.resume().catch(() => { }); if (p.seq > 8) { problem = "Llega tu voz, pero el navegador no la deja sonar: tocá pausa y otra vez ▶."; tell(p.session, 0); } return; }
       session = p.session; lastSeq = p.seq;
       clearTimeout(back); clearTimeout(lost);
+      problem = "";
+      tell(p.session, 1);
       lost = setTimeout(finish, LOST);
 
       let when = base + (p.seq - baseSeq) * p.pcm.length / RATE;
@@ -154,24 +198,24 @@
       if (client || joining) return;
       joining = true;
       try {
-        const c = await connect({ clientId: "rfv-" + Math.random().toString(36).slice(2, 14) });
-        client = c;
-        c.on("connect", () => c.subscribe(topic, { qos: 0 }));
-        c.on("message", (t, buf) => {
-          if (t === topic) chain = chain.then(() => open(topic, new Uint8Array(buf))).then(take).catch(() => { });
+        client = await connect({
+          prefix: "rfv-", topics: topic,
+          onMessage: (t, buf) => {
+            if (t === topic) chain = chain.then(() => open(topic, new Uint8Array(buf))).then(take).catch(() => { });
+          },
         });
         if (!playing) leave();
       } catch { if (playing) setTimeout(() => { if (playing) join(); }, 15000); }
       joining = false;
     }
-    function leave() { if (client) client.end(true); client = null; }
+    function leave() { if (client) client.end(); client = null; }
 
     return {
       setVolume(v) { volume = +v; if (gain) gain.gain.value = volume; },
       setPlaying(on) {
         if (on === playing || !window.AudioContext || !window.crypto?.subtle) return;
         playing = on;
-        if (!on) { finish(); leave(); return; }
+        if (!on) { finish(); leave(); if (ctx) ctx.suspend().catch(() => { }); return; }
         if (!ctx) {
           // lo creamos con el toque en ▶: después el navegador ya no nos dejaría sonar
           if (navigator.audioSession) try { navigator.audioSession.type = "playback"; } catch { }
@@ -180,7 +224,7 @@
           gain.gain.value = volume;
           gain.connect(ctx.destination);
         }
-        ctx.resume().then(() => { if (!live) return ctx.suspend(); }).catch(() => { });
+        ctx.resume().catch(() => { }); // queda despierto mientras suena la radio: la voz entra aun con la pantalla apagada
         join();
       },
     };

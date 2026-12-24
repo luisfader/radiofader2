@@ -61,6 +61,20 @@
   ls.onload = () => { presence = window.RadioFaderListeners(S.id, S.lang); presence.setPlaying(on); };
   document.head.appendChild(ls);
 
+  // «al aire»: la voz del estudio interrumpe la programación (player/live.js).
+  // Solo en las estaciones con "studio": true en station.json.
+  let voice = { setPlaying() {}, setVolume() {} }, duck = 1;
+  if (S.studio) {
+    const lv = document.createElement("script");
+    lv.src = new URL("live.js?v=20261224aire", here).href;
+    lv.onload = () => {
+      voice = window.RadioFaderLive.start({ station: S.id, lang: S.lang, setDuck: k => { duck = k; applyVolume(); } });
+      voice.setVolume(vol.value);
+      voice.setPlaying(on);
+    };
+    document.head.appendChild(lv);
+  }
+
 
   const audio = new Audio();
   audio.preload = "auto";
@@ -198,6 +212,7 @@
     if (on) tune(); // после паузы возвращаемся в живой эфир
     else { waitUntil = 0; clearTimeout(retry); clearTimeout(watchdog); audio.pause(); }
     presence.setPlaying(on);
+    voice.setPlaying(on);
   }
   $("#play").addEventListener("click", () => toggle(!on));
   // кнопки на экране блокировки и в шторке уведомлений
@@ -210,8 +225,14 @@
   audio.addEventListener("pause", () => { if (on && !audio.ended && audio.src !== SILENCE && !audio.error && audio.readyState > 2) toggle(false); });
   const vol = $("#vol");
   vol.value = localStorage.getItem("rf-vol") ?? 0.9;
-  audio.volume = vol.value;
-  vol.addEventListener("input", () => { audio.volume = vol.value; localStorage.setItem("rf-vol", vol.value); });
+  // en iPhone la página no puede cambiar el volumen: ahí, con voz al aire, la música se corta del todo
+  const fixedVolume = (() => { const a = new Audio(); a.volume = 0.5; return a.volume !== 0.5; })();
+  function applyVolume() {
+    audio.volume = vol.value * duck;
+    audio.muted = duck === 0 || (fixedVolume && duck < 0.9);
+  }
+  applyVolume();
+  vol.addEventListener("input", () => { applyVolume(); voice.setVolume(vol.value); localStorage.setItem("rf-vol", vol.value); });
 
   function render() {
     const L = cur || locate(now());

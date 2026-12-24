@@ -6,39 +6,33 @@
   const STATIONS = [
     { id: "fader2", name: "Radio Fader II", note: "", ready: true },
   ];
-  // clave privada de firma, cifrada con la clave del estudio (PBKDF2 + AES-GCM)
-  const LOCKED = {"salt":"rS2M4V0U+e0jvGakaAU+fQ==","iv":"Eqt765RJbL5vlbv/","data":"9fhUP3+PeQ8J0OYC9z19x7P7ELfAYoEcKpEHDf0Y0bJ1tFDARRFnFdBvVkNxebybKK2CRuVdEBy95KZmy4HHYPGBp6tPPp739ndR98X4oT2fBZKn526aK358CLCDIb9DZck7H9ppvXh7xE961XRpnFgqXwK34bNAxlO1C+mGEd6L9IbCciHIroaecl1TyAvCGgqacE0EjeP0ug=="};
+  // Clave privada de firma, cifrada (PBKDF2 + AES-GCM). Para abrirla hacen falta dos cosas:
+  // la llave del dispositivo, que trae el enlace privado, y la contraseña. Este archivo es
+  // público: con la contraseña sola alguien podría adivinarla probando; con la llave, no.
+  const LOCKED = {"salt":"e8T8ybn0F4NwvXT0S6/9nw==","iv":"Ahjd9lcD+LNT1BC6","data":"1gScypfQeiETVtiiKJkSraVJjYAzcc1iDz88kfZBz8b0y+GxsXYZpcyQ/MqTFhL0QE2aIVYn+hzVIiM/ITQXVdI7SORBZVedFrAzUkAix8KFm0pnFPC2R2S7CJXFBz7VrzgH+iWW1KJwDRkW32tZpQ0vg6hXGwuApG8id6slfkcyFWkNNwdNPtoOkMXcKdARtBl8AZHo47o7Ow=="};
 
   const RF = window.RadioFaderLive;
   const CHUNK = RF.RATE / 4; // 0,25 s
   const $ = s => document.querySelector(s);
   const bytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
 
-  // ---------- clave ----------
-  // Queda guardada en este navegador como clave no exportable: se escribe una sola vez.
-  const store = (mode, run) => new Promise((ok, bad) => {
-    const q = indexedDB.open("rf-estudio", 1);
-    q.onupgradeneeded = () => q.result.createObjectStore("k");
-    q.onerror = () => bad(q.error);
-    q.onsuccess = () => {
-      const r = run(q.result.transaction("k", mode).objectStore("k"));
-      r.onsuccess = () => { ok(r.result); q.result.close(); };
-      r.onerror = () => bad(r.error);
-    };
-  });
-  let signKey = null;
-  async function unlock(pass) {
-    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+  // ---------- contraseña ----------
+  // La llave queda guardada en este navegador; la contraseña se pide cada vez y no se guarda.
+  const SAVED = "rf-estudio-llave";
+  let device = null, signKey = null;
+  async function unlock(password) {
+    const secret = new TextEncoder().encode(device + "\n" + password.trim());
+    const base = await crypto.subtle.importKey("raw", secret, "PBKDF2", false, ["deriveKey"]);
     const aes = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: bytes(LOCKED.salt), iterations: 600000 }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
     const raw = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes(LOCKED.iv) }, aes, bytes(LOCKED.data));
     signKey = await crypto.subtle.importKey("pkcs8", raw, RF.ALG, false, ["sign"]);
-    store("readwrite", s => s.put(signKey, "sign")).catch(() => { }); // sin esperar: si no se puede guardar, igual se entra
   }
   $("#login").addEventListener("submit", async e => {
     e.preventDefault();
-    $("#loginMsg").textContent = "";
-    try { await unlock($("#pass").value); enter(); }
-    catch { $("#loginMsg").textContent = "Esa clave no es. Revisala y probá de nuevo."; }
+    if (signKey) return;
+    $("#loginMsg").textContent = "Entrando…";
+    try { await unlock($("#pass").value); $("#pass").value = ""; $("#loginMsg").textContent = ""; enter(); }
+    catch { $("#loginMsg").textContent = "Esa contraseña no es. Revisá mayúsculas y minúsculas, y probá de nuevo."; }
   });
 
   // ---------- radios y oyentes ----------
@@ -257,17 +251,15 @@
 
   // ---------- entrada ----------
   function enter() { $("#boot").hidden = true; $("#login").hidden = true; $("#desk").hidden = false; dial(); }
-  (async () => {
-    // el enlace privado trae la clave después de #, que el navegador no manda a ningún servidor
-    const m = location.hash.match(/^#clave=(.+)$/);
-    if (m) {
-      history.replaceState(null, "", location.pathname + location.search);
-      try { await unlock(decodeURIComponent(m[1])); } catch { }
-    }
-    if (!signKey) signKey = await Promise.race([
-      store("readonly", s => s.get("sign")).catch(() => null),
-      new Promise(r => setTimeout(r, 2000, null)), // hay navegadores internos donde el guardado no contesta
-    ]);
-    if (signKey) enter(); else { $("#boot").hidden = true; $("#login").hidden = false; }
-  })();
+  // el enlace privado trae la llave después de #, que el navegador no manda a ningún servidor
+  const m = location.hash.match(/^#llave=([\w-]+)$/);
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  try {
+    if (m) localStorage.setItem(SAVED, m[1]);
+    device = localStorage.getItem(SAVED);
+    indexedDB.deleteDatabase("rf-estudio"); // la versión anterior guardaba acá la entrada sin contraseña
+  } catch { }
+  if (m) device = m[1];
+  if (device) { $("#boot").hidden = true; $("#login").hidden = false; }
+  else $("#boot").textContent = "Este navegador todavía no está habilitado. Abrí una vez tu enlace privado y después entrá con tu contraseña.";
 })();

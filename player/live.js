@@ -11,7 +11,7 @@
 (function () {
   const BROKER = new URLSearchParams(location.search).get("presence") || "wss://broker.hivemq.com:8884/mqtt";
   const LIB = new URL("mqtt.min.js?v=5.17.0", document.currentScript.src).href; // mqtt@5.17.0 (MIT), copia propia: no depende de otro sitio
-  const PUBLIC_KEY = {"kty":"EC","crv":"P-256","x":"T4R9KQNiqJe5caFJVXWmgT7LBkxz-JB44hDFTLYhmdQ","y":"k1Op648QobXo0HXH4wPwsHpmmYXsO3yfX93eLdllhsw"};
+  const PUBLIC_KEY = {"kty":"EC","crv":"P-256","x":"m0UDUEsBj01wddwu1gPBOpVRRmGT2DFNihTKYZHdu6c","y":"gtw4JDWuz4Jos9Zc6wXdK0s4eilZZcHNiD3UKvIFKEE"};
   const RATE = 24000, HEAD = 28, SIGN = 64;
   const BUFFER = 1;       // segundos de reserva contra los cortes de la red
   const LOST = 5000;      // sin paquetes durante este tiempo = se cortó, vuelve la música

@@ -66,7 +66,7 @@
   let voice = { setPlaying() {}, setVolume() {} }, duck = 1;
   if (S.studio) {
     const lv = document.createElement("script");
-    lv.src = new URL("live.js?v=20261224aire", here).href;
+    lv.src = new URL("live.js?v=20261224b", here).href;
     lv.onload = () => {
       voice = window.RadioFaderLive.start({ station: S.id, lang: S.lang, setDuck: k => { duck = k; applyVolume(); } });
       voice.setVolume(vol.value);

@@ -32,7 +32,7 @@
     const aes = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: bytes(LOCKED.salt), iterations: 600000 }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
     const raw = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes(LOCKED.iv) }, aes, bytes(LOCKED.data));
     signKey = await crypto.subtle.importKey("pkcs8", raw, RF.ALG, false, ["sign"]);
-    await store("readwrite", s => s.put(signKey, "sign")).catch(() => { });
+    store("readwrite", s => s.put(signKey, "sign")).catch(() => { }); // sin esperar: si no se puede guardar, igual se entra
   }
   $("#login").addEventListener("submit", async e => {
     e.preventDefault();
@@ -64,14 +64,24 @@
 
   // ---------- conexión ----------
   let client = null;
+  const READY = "Conectado. Elegí la radio y tocá «Al aire».";
+  // qué pasa mientras no estamos al aire: el texto debajo del botón nunca queda vacío
+  function idle() {
+    if (onAir || testing) return;
+    if (client?.connected) say(READY); else say("Conectando con las radios…");
+  }
   async function dial() {
+    idle();
+    setTimeout(() => {
+      if (!onAir && !client?.connected) say("No hay conexión con el servicio de audio. Sigo intentando; probá con otra red, por ejemplo datos en vez de wifi.", true);
+    }, 12000);
     try { client = await RF.connect({ clientId: "rfs-" + Math.random().toString(36).slice(2, 14) }); }
     catch { say("No se pudo cargar la conexión. Revisá internet; reintento en unos segundos.", true); setTimeout(dial, 5000); return; }
     client.on("connect", () => {
       client.subscribe("radiofader/v1/+/listeners/+", { qos: 0 });
       client.subscribe(STATIONS.map(s => RF.topicOf(s.id)), { qos: 0 }); // nos escuchamos para confirmar que la voz sale
       counts();
-      if (!onAir) say("");
+      idle();
     });
     client.on("close", counts);
     client.on("message", (topic, buf) => {
@@ -232,7 +242,7 @@
   });
   $("#test").addEventListener("click", async () => {
     if (busy) return;
-    if (testing) { closeMic(); say(""); return; }
+    if (testing) { closeMic(); idle(); return; }
     busy = true;
     try {
       await openMic();
@@ -246,7 +256,7 @@
   addEventListener("pagehide", stop);
 
   // ---------- entrada ----------
-  function enter() { $("#login").hidden = true; $("#desk").hidden = false; dial(); }
+  function enter() { $("#boot").hidden = true; $("#login").hidden = true; $("#desk").hidden = false; dial(); }
   (async () => {
     // el enlace privado trae la clave después de #, que el navegador no manda a ningún servidor
     const m = location.hash.match(/^#clave=(.+)$/);
@@ -254,7 +264,10 @@
       history.replaceState(null, "", location.pathname + location.search);
       try { await unlock(decodeURIComponent(m[1])); } catch { }
     }
-    if (!signKey) signKey = await store("readonly", s => s.get("sign")).catch(() => null);
-    if (signKey) enter(); else $("#login").hidden = false;
+    if (!signKey) signKey = await Promise.race([
+      store("readonly", s => s.get("sign")).catch(() => null),
+      new Promise(r => setTimeout(r, 2000, null)), // hay navegadores internos donde el guardado no contesta
+    ]);
+    if (signKey) enter(); else { $("#boot").hidden = true; $("#login").hidden = false; }
   })();
 })();

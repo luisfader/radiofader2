@@ -7,11 +7,20 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0c1719">
 <title>Estudio · Radio Fader</title>
-<link rel="stylesheet" href="studio.css?v=20261224aire">
+<link rel="stylesheet" href="studio.css?v=20261224b">
 </head>
 <body>
 <main>
   <h1>Estudio</h1>
+  <p id="boot" role="status">Abriendo el estudio…</p>
+  <noscript><p>Este navegador tiene JavaScript apagado. Abrí esta página en Chrome.</p></noscript>
+  <script>
+    // si algo falla al abrir, que se lea acá en vez de quedar la página vacía
+    addEventListener("error", function (e) {
+      var b = document.getElementById("boot");
+      if (b && !b.hidden) b.textContent = "El estudio no pudo abrirse en este navegador. Probá en Chrome. (" + (e.message || "no se cargó un archivo") + ")";
+    }, true);
+  </script>
 
   <form id="login" hidden>
     <label for="pass">Clave del estudio</label>
@@ -41,7 +50,7 @@
     </section>
   </div>
 </main>
-<script src="../player/live.js?v=20261224aire"></script>
-<script src="studio.js?v=20261224aire"></script>
+<script src="../player/live.js?v=20261224b"></script>
+<script src="studio.js?v=20261224b"></script>
 </body>
 </html>

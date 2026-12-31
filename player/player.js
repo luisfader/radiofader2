@@ -39,10 +39,19 @@
     return { wd: WD[p.weekday], s: +p.hour * 3600 + +p.minute * 60 + +p.second + (Date.now() % 1000) / 1000 };
   }
 
-  const dayItems = wd => G.days.find(d => d.weekday === wd).items;
+  // día con fecha propia (schedule.json → datedDays): vale para la fecha de ese día de la semana más cercana
+  const dayOf = wd => {
+    if (G.datedDays) {
+      const ahead = (wd - now().wd + 7) % 7, d = new Date(Date.now() + (ahead === 6 ? -1 : ahead) * 86400000);
+      const dated = G.datedDays[new Intl.DateTimeFormat("en-CA", { timeZone: S.timezone, year: "numeric", month: "2-digit", day: "2-digit" }).format(d)];
+      if (dated && dated.weekday === wd) return dated;
+    }
+    return G.days.find(d => d.weekday === wd);
+  };
+  const dayItems = wd => dayOf(wd).items;
   const lib = id => G.library[id];
   // у дня может быть своя сетка (передачи только по воскресеньям и т. п.)
-  const partsOf = wd => (G.days.find(d => d.weekday === wd) || {}).dayparts || G.dayparts;
+  const partsOf = wd => (dayOf(wd) || {}).dayparts || G.dayparts;
   const partAt = (s, wd) => { const P = partsOf(wd); return P.find(p => s >= hms(p.from) && s < hms(p.to)) || P[0]; };
   function hms(x) { const [h, m] = x.split(":").map(Number); return h * 3600 + m * 60; }
 
